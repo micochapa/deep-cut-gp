@@ -284,6 +284,9 @@ function buildShareText(puzzle, results, score, max, streak) {
 
 let lastSummaryIndex = TODAY_INDEX; // day shown in the current summary (for Practice-again)
 function renderSummary(dayData, puzzle, mode, results, score, max, streak) {
+  if (mode !== 'practice' && window.alldle && typeof window.alldle.completeMode === 'function') {
+    try { window.alldle.completeMode('classic', { won: score > 0, score: score, maxScore: max }); } catch (e) {}
+  }
   lastSummaryIndex = ((puzzle - 1) % CONFIG.TOTAL_DAYS + CONFIG.TOTAL_DAYS) % CONFIG.TOTAL_DAYS;
   $('summary-title').textContent =
     (mode === 'practice' ? `Practice result — Puzzle #${puzzle}` : `Puzzle #${puzzle} complete`);
