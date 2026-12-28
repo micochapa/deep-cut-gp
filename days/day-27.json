@@ -1,0 +1,9941 @@
+{
+ "day": 27,
+ "puzzleNumber": 27,
+ "format": "7 prompts x 25s",
+ "prompts": [
+  {
+   "id": "pole_all",
+   "family": "pole_all",
+   "text": "Name a driver who started a Grand Prix from pole position",
+   "answerType": "driver",
+   "answerCount": 114,
+   "tierCounts": {
+    "5": 11,
+    "4": 17,
+    "3": 40,
+    "2": 28,
+    "1": 18
+   },
+   "flags": [],
+   "answers": [
+    {
+     "name": "Dick Rathmann",
+     "entityId": "driver:dick_rathmann",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Dick Rathmann",
+      "Rathmann",
+      "D. Rathmann"
+     ]
+    },
+    {
+     "name": "Duke Nalon",
+     "entityId": "driver:nalon",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Duke Nalon",
+      "Nalon",
+      "D. Nalon"
+     ]
+    },
+    {
+     "name": "Eddie Sachs",
+     "entityId": "driver:sachs",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Eddie Sachs",
+      "Sachs",
+      "E. Sachs"
+     ]
+    },
+    {
+     "name": "Felice Bonetto",
+     "entityId": "driver:bonetto",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Felice Bonetto",
+      "Bonetto",
+      "F. Bonetto"
+     ]
+    },
+    {
+     "name": "Jack McGrath",
+     "entityId": "driver:mcgrath",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Jack McGrath",
+      "McGrath",
+      "J. McGrath"
+     ]
+    },
+    {
+     "name": "Jerry Hoyt",
+     "entityId": "driver:hoyt",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Jerry Hoyt",
+      "Hoyt",
+      "J. Hoyt"
+     ]
+    },
+    {
+     "name": "Johnny Thomson",
+     "entityId": "driver:thomson",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Johnny Thomson",
+      "Thomson",
+      "J. Thomson"
+     ]
+    },
+    {
+     "name": "Pat Flaherty",
+     "entityId": "driver:flaherty",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Pat Flaherty",
+      "Flaherty",
+      "P. Flaherty"
+     ]
+    },
+    {
+     "name": "Pat O'Connor",
+     "entityId": "driver:connor",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Pat O'Connor",
+      "O'Connor",
+      "P. O'Connor"
+     ]
+    },
+    {
+     "name": "Tony Brooks",
+     "entityId": "driver:brooks",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Tony Brooks",
+      "Brooks",
+      "T. Brooks"
+     ]
+    },
+    {
+     "name": "Walt Faulkner",
+     "entityId": "driver:faulkner",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Walt Faulkner",
+      "Faulkner",
+      "W. Faulkner"
+     ]
+    },
+    {
+     "name": "Bill Vukovich",
+     "entityId": "driver:vukovich",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Bill Vukovich",
+      "Vukovich",
+      "B. Vukovich"
+     ]
+    },
+    {
+     "name": "Bruno Giacomelli",
+     "entityId": "driver:giacomelli",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Bruno Giacomelli",
+      "Giacomelli",
+      "B. Giacomelli"
+     ]
+    },
+    {
+     "name": "Carlos Pace",
+     "entityId": "driver:pace",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Carlos Pace",
+      "Pace",
+      "C. Pace"
+     ]
+    },
+    {
+     "name": "Eugenio Castellotti",
+     "entityId": "driver:castellotti",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Eugenio Castellotti",
+      "Castellotti",
+      "E. Castellotti"
+     ]
+    },
+    {
+     "name": "Fred Agabashian",
+     "entityId": "driver:agabashian",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Fred Agabashian",
+      "Agabashian",
+      "F. Agabashian"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jabouille",
+     "entityId": "driver:jabouille",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jean-Pierre Jabouille",
+      "Jabouille",
+      "J. Jabouille"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jarier",
+     "entityId": "driver:jarier",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jean-Pierre Jarier",
+      "Jarier",
+      "J. Jarier"
+     ]
+    },
+    {
+     "name": "Jo Bonnier",
+     "entityId": "driver:bonnier",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jo Bonnier",
+      "Bonnier",
+      "J. Bonnier"
+     ]
+    },
+    {
+     "name": "Jo Siffert",
+     "entityId": "driver:siffert",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jo Siffert",
+      "Siffert",
+      "J. Siffert"
+     ]
+    },
+    {
+     "name": "José Froilán González",
+     "entityId": "driver:gonzalez",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "José Froilán González",
+      "González",
+      "J. González"
+     ]
+    },
+    {
+     "name": "Luigi Fagioli",
+     "entityId": "driver:fagioli",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Luigi Fagioli",
+      "Fagioli",
+      "L. Fagioli"
+     ]
+    },
+    {
+     "name": "Luigi Villoresi",
+     "entityId": "driver:villoresi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Luigi Villoresi",
+      "Villoresi",
+      "L. Villoresi"
+     ]
+    },
+    {
+     "name": "Mike Parkes",
+     "entityId": "driver:parkes",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Mike Parkes",
+      "Parkes",
+      "M. Parkes"
+     ]
+    },
+    {
+     "name": "Mike Spence",
+     "entityId": "driver:spence",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Mike Spence",
+      "Spence",
+      "M. Spence"
+     ]
+    },
+    {
+     "name": "Stuart Lewis-Evans",
+     "entityId": "driver:lewis-evans",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Stuart Lewis-Evans",
+      "Lewis-Evans",
+      "S. Lewis-Evans"
+     ]
+    },
+    {
+     "name": "Teo Fabi",
+     "entityId": "driver:fabi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Teo Fabi",
+      "Fabi",
+      "T. Fabi"
+     ]
+    },
+    {
+     "name": "Vittorio Brambilla",
+     "entityId": "driver:brambilla",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Vittorio Brambilla",
+      "Brambilla",
+      "V. Brambilla"
+     ]
+    },
+    {
+     "name": "Andrea de Cesaris",
+     "entityId": "driver:cesaris",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Andrea de Cesaris",
+      "de Cesaris",
+      "A. de Cesaris"
+     ]
+    },
+    {
+     "name": "Carlos Reutemann",
+     "entityId": "driver:reutemann",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Carlos Reutemann",
+      "Reutemann",
+      "C. Reutemann"
+     ]
+    },
+    {
+     "name": "Chris Amon",
+     "entityId": "driver:amon",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Chris Amon",
+      "Amon",
+      "C. Amon"
+     ]
+    },
+    {
+     "name": "Clay Regazzoni",
+     "entityId": "driver:regazzoni",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Clay Regazzoni",
+      "Regazzoni",
+      "C. Regazzoni"
+     ]
+    },
+    {
+     "name": "Dan Gurney",
+     "entityId": "driver:gurney",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Dan Gurney",
+      "Gurney",
+      "D. Gurney"
+     ]
+    },
+    {
+     "name": "Denny Hulme",
+     "entityId": "driver:hulme",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Denny Hulme",
+      "Hulme",
+      "D. Hulme"
+     ]
+    },
+    {
+     "name": "Didier Pironi",
+     "entityId": "driver:pironi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Didier Pironi",
+      "Pironi",
+      "D. Pironi"
+     ]
+    },
+    {
+     "name": "Elio de Angelis",
+     "entityId": "driver:angelis",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Elio de Angelis",
+      "de Angelis",
+      "E. de Angelis"
+     ]
+    },
+    {
+     "name": "Giancarlo Fisichella",
+     "entityId": "driver:fisichella",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Giancarlo Fisichella",
+      "Fisichella",
+      "G. Fisichella"
+     ]
+    },
+    {
+     "name": "Heikki Kovalainen",
+     "entityId": "driver:kovalainen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Heikki Kovalainen",
+      "Kovalainen",
+      "H. Kovalainen"
+     ]
+    },
+    {
+     "name": "Heinz-Harald Frentzen",
+     "entityId": "driver:frentzen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Heinz-Harald Frentzen",
+      "Frentzen",
+      "H. Frentzen"
+     ]
+    },
+    {
+     "name": "Isack Hadjar",
+     "entityId": "driver:hadjar",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Isack Hadjar",
+      "Hadjar",
+      "I. Hadjar"
+     ]
+    },
+    {
+     "name": "Jacky Ickx",
+     "entityId": "driver:ickx",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jacky Ickx",
+      "Ickx",
+      "J. Ickx"
+     ]
+    },
+    {
+     "name": "Jacques Laffite",
+     "entityId": "driver:laffite",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jacques Laffite",
+      "Laffite",
+      "J. Laffite"
+     ]
+    },
+    {
+     "name": "Jarno Trulli",
+     "entityId": "driver:trulli",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jarno Trulli",
+      "Trulli",
+      "J. Trulli"
+     ]
+    },
+    {
+     "name": "Jean Alesi",
+     "entityId": "driver:alesi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean Alesi",
+      "Alesi",
+      "J. Alesi"
+     ]
+    },
+    {
+     "name": "Jochen Rindt",
+     "entityId": "driver:rindt",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jochen Rindt",
+      "Rindt",
+      "J. Rindt"
+     ]
+    },
+    {
+     "name": "John Surtees",
+     "entityId": "driver:surtees",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "John Surtees",
+      "Surtees",
+      "J. Surtees"
+     ]
+    },
+    {
+     "name": "John Watson",
+     "entityId": "driver:watson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "John Watson",
+      "Watson",
+      "J. Watson"
+     ]
+    },
+    {
+     "name": "Lance Stroll",
+     "entityId": "driver:stroll",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Lance Stroll",
+      "Stroll",
+      "L. Stroll"
+     ]
+    },
+    {
+     "name": "Lorenzo Bandini",
+     "entityId": "driver:bandini",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Lorenzo Bandini",
+      "Bandini",
+      "L. Bandini"
+     ]
+    },
+    {
+     "name": "Maurice Trintignant",
+     "entityId": "driver:trintignant",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Maurice Trintignant",
+      "Trintignant",
+      "M. Trintignant"
+     ]
+    },
+    {
+     "name": "Michele Alboreto",
+     "entityId": "driver:alboreto",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Michele Alboreto",
+      "Alboreto",
+      "M. Alboreto"
+     ]
+    },
+    {
+     "name": "Mike Hawthorn",
+     "entityId": "driver:hawthorn",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mike Hawthorn",
+      "Hawthorn",
+      "M. Hawthorn"
+     ]
+    },
+    {
+     "name": "Nick Heidfeld",
+     "entityId": "driver:heidfeld",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nick Heidfeld",
+      "Heidfeld",
+      "N. Heidfeld"
+     ]
+    },
+    {
+     "name": "Nico Hülkenberg",
+     "entityId": "driver:hulkenberg",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nico Hülkenberg",
+      "Hülkenberg",
+      "N. Hülkenberg"
+     ]
+    },
+    {
+     "name": "Nino Farina",
+     "entityId": "driver:farina",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nino Farina",
+      "Farina",
+      "N. Farina"
+     ]
+    },
+    {
+     "name": "Pastor Maldonado",
+     "entityId": "driver:maldonado",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pastor Maldonado",
+      "Maldonado",
+      "P. Maldonado"
+     ]
+    },
+    {
+     "name": "Patrick Depailler",
+     "entityId": "driver:depailler",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Patrick Depailler",
+      "Depailler",
+      "P. Depailler"
+     ]
+    },
+    {
+     "name": "Patrick Tambay",
+     "entityId": "driver:tambay",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Patrick Tambay",
+      "Tambay",
+      "P. Tambay"
+     ]
+    },
+    {
+     "name": "Peter Revson",
+     "entityId": "driver:revson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Peter Revson",
+      "Revson",
+      "P. Revson"
+     ]
+    },
+    {
+     "name": "Phil Hill",
+     "entityId": "driver:phil_hill",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Phil Hill",
+      "Hill",
+      "P. Hill"
+     ]
+    },
+    {
+     "name": "Pierre Gasly",
+     "entityId": "driver:gasly",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pierre Gasly",
+      "Gasly",
+      "P. Gasly"
+     ]
+    },
+    {
+     "name": "René Arnoux",
+     "entityId": "driver:arnoux",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "René Arnoux",
+      "Arnoux",
+      "R. Arnoux"
+     ]
+    },
+    {
+     "name": "Riccardo Patrese",
+     "entityId": "driver:patrese",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Riccardo Patrese",
+      "Patrese",
+      "R. Patrese"
+     ]
+    },
+    {
+     "name": "Robert Kubica",
+     "entityId": "driver:kubica",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Robert Kubica",
+      "Kubica",
+      "R. Kubica"
+     ]
+    },
+    {
+     "name": "Ronnie Peterson",
+     "entityId": "driver:peterson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ronnie Peterson",
+      "Peterson",
+      "R. Peterson"
+     ]
+    },
+    {
+     "name": "Thierry Boutsen",
+     "entityId": "driver:boutsen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Thierry Boutsen",
+      "Boutsen",
+      "T. Boutsen"
+     ]
+    },
+    {
+     "name": "Tom Pryce",
+     "entityId": "driver:pryce",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Tom Pryce",
+      "Pryce",
+      "T. Pryce"
+     ]
+    },
+    {
+     "name": "Wolfgang von Trips",
+     "entityId": "driver:trips",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Wolfgang von Trips",
+      "von Trips",
+      "W. von Trips"
+     ]
+    },
+    {
+     "name": "Alan Jones",
+     "entityId": "driver:jones",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alan Jones",
+      "Jones",
+      "A. Jones"
+     ]
+    },
+    {
+     "name": "Alberto Ascari",
+     "entityId": "driver:ascari",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alberto Ascari",
+      "Ascari",
+      "A. Ascari"
+     ]
+    },
+    {
+     "name": "Carlos Sainz",
+     "entityId": "driver:sainz",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Carlos Sainz",
+      "Sainz",
+      "C. Sainz"
+     ]
+    },
+    {
+     "name": "Damon Hill",
+     "entityId": "driver:damon_hill",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Damon Hill",
+      "Hill",
+      "D. Hill"
+     ]
+    },
+    {
+     "name": "Daniel Ricciardo",
+     "entityId": "driver:ricciardo",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Daniel Ricciardo",
+      "Ricciardo",
+      "D. Ricciardo"
+     ]
+    },
+    {
+     "name": "David Coulthard",
+     "entityId": "driver:coulthard",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "David Coulthard",
+      "Coulthard",
+      "D. Coulthard"
+     ]
+    },
+    {
+     "name": "Emerson Fittipaldi",
+     "entityId": "driver:emerson_fittipaldi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Emerson Fittipaldi",
+      "Fittipaldi",
+      "E. Fittipaldi"
+     ]
+    },
+    {
+     "name": "Felipe Massa",
+     "entityId": "driver:massa",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Felipe Massa",
+      "Massa",
+      "F. Massa"
+     ]
+    },
+    {
+     "name": "Gerhard Berger",
+     "entityId": "driver:berger",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Gerhard Berger",
+      "Berger",
+      "G. Berger"
+     ]
+    },
+    {
+     "name": "Gilles Villeneuve",
+     "entityId": "driver:gilles_villeneuve",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Gilles Villeneuve",
+      "Villeneuve",
+      "G. Villeneuve"
+     ]
+    },
+    {
+     "name": "Graham Hill",
+     "entityId": "driver:hill",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Graham Hill",
+      "Hill",
+      "G. Hill"
+     ]
+    },
+    {
+     "name": "Jack Brabham",
+     "entityId": "driver:jack_brabham",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jack Brabham",
+      "Brabham",
+      "J. Brabham"
+     ]
+    },
+    {
+     "name": "Jackie Stewart",
+     "entityId": "driver:stewart",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jackie Stewart",
+      "Stewart",
+      "J. Stewart"
+     ]
+    },
+    {
+     "name": "Jacques Villeneuve",
+     "entityId": "driver:villeneuve",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jacques Villeneuve",
+      "Villeneuve",
+      "J. Villeneuve"
+     ]
+    },
+    {
+     "name": "James Hunt",
+     "entityId": "driver:hunt",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "James Hunt",
+      "Hunt",
+      "J. Hunt"
+     ]
+    },
+    {
+     "name": "Jim Clark",
+     "entityId": "driver:clark",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jim Clark",
+      "Clark",
+      "J. Clark"
+     ]
+    },
+    {
+     "name": "Jody Scheckter",
+     "entityId": "driver:scheckter",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jody Scheckter",
+      "Scheckter",
+      "J. Scheckter"
+     ]
+    },
+    {
+     "name": "Juan Fangio",
+     "entityId": "driver:fangio",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Juan Fangio",
+      "Fangio",
+      "J. Fangio"
+     ]
+    },
+    {
+     "name": "Juan Pablo Montoya",
+     "entityId": "driver:montoya",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Juan Pablo Montoya",
+      "Pablo Montoya",
+      "J. Pablo Montoya"
+     ]
+    },
+    {
+     "name": "Keke Rosberg",
+     "entityId": "driver:keke_rosberg",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Keke Rosberg",
+      "Rosberg",
+      "K. Rosberg"
+     ]
+    },
+    {
+     "name": "Mario Andretti",
+     "entityId": "driver:mario_andretti",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mario Andretti",
+      "Andretti",
+      "M. Andretti"
+     ]
+    },
+    {
+     "name": "Mark Webber",
+     "entityId": "driver:webber",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mark Webber",
+      "Webber",
+      "M. Webber"
+     ]
+    },
+    {
+     "name": "Mika Häkkinen",
+     "entityId": "driver:hakkinen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mika Häkkinen",
+      "Häkkinen",
+      "M. Häkkinen"
+     ]
+    },
+    {
+     "name": "Oscar Piastri",
+     "entityId": "driver:piastri",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Oscar Piastri",
+      "Piastri",
+      "O. Piastri"
+     ]
+    },
+    {
+     "name": "Ralf Schumacher",
+     "entityId": "driver:ralf_schumacher",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Ralf Schumacher",
+      "Schumacher",
+      "R. Schumacher"
+     ]
+    },
+    {
+     "name": "Rubens Barrichello",
+     "entityId": "driver:barrichello",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Rubens Barrichello",
+      "Barrichello",
+      "R. Barrichello"
+     ]
+    },
+    {
+     "name": "Sergio Pérez",
+     "entityId": "driver:perez",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Sergio Pérez",
+      "Pérez",
+      "S. Pérez"
+     ]
+    },
+    {
+     "name": "Stirling Moss",
+     "entityId": "driver:moss",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Stirling Moss",
+      "Moss",
+      "S. Moss"
+     ]
+    },
+    {
+     "name": "Alain Prost",
+     "entityId": "driver:prost",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Alain Prost",
+      "Prost",
+      "A. Prost"
+     ]
+    },
+    {
+     "name": "Andrea Kimi Antonelli",
+     "entityId": "driver:antonelli",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Andrea Kimi Antonelli",
+      "Antonelli",
+      "A. Antonelli"
+     ]
+    },
+    {
+     "name": "Ayrton Senna",
+     "entityId": "driver:senna",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Ayrton Senna",
+      "Senna",
+      "A. Senna"
+     ]
+    },
+    {
+     "name": "Charles Leclerc",
+     "entityId": "driver:leclerc",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Charles Leclerc",
+      "Leclerc",
+      "C. Leclerc"
+     ]
+    },
+    {
+     "name": "Fernando Alonso",
+     "entityId": "driver:alonso",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Fernando Alonso",
+      "Alonso",
+      "F. Alonso"
+     ]
+    },
+    {
+     "name": "George Russell",
+     "entityId": "driver:russell",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "George Russell",
+      "Russell",
+      "G. Russell"
+     ]
+    },
+    {
+     "name": "Jenson Button",
+     "entityId": "driver:button",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jenson Button",
+      "Button",
+      "J. Button"
+     ]
+    },
+    {
+     "name": "Kimi Räikkönen",
+     "entityId": "driver:raikkonen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Kimi Räikkönen",
+      "Räikkönen",
+      "K. Räikkönen"
+     ]
+    },
+    {
+     "name": "Lando Norris",
+     "entityId": "driver:norris",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lando Norris",
+      "Norris",
+      "L. Norris"
+     ]
+    },
+    {
+     "name": "Lewis Hamilton",
+     "entityId": "driver:hamilton",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lewis Hamilton",
+      "Hamilton",
+      "L. Hamilton"
+     ]
+    },
+    {
+     "name": "Max Verstappen",
+     "entityId": "driver:max_verstappen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Max Verstappen",
+      "Verstappen",
+      "M. Verstappen"
+     ]
+    },
+    {
+     "name": "Michael Schumacher",
+     "entityId": "driver:michael_schumacher",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Michael Schumacher",
+      "Schumacher",
+      "M. Schumacher"
+     ]
+    },
+    {
+     "name": "Nelson Piquet",
+     "entityId": "driver:piquet",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nelson Piquet",
+      "Piquet",
+      "N. Piquet"
+     ]
+    },
+    {
+     "name": "Nico Rosberg",
+     "entityId": "driver:rosberg",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nico Rosberg",
+      "Rosberg",
+      "N. Rosberg"
+     ]
+    },
+    {
+     "name": "Nigel Mansell",
+     "entityId": "driver:mansell",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nigel Mansell",
+      "Mansell",
+      "N. Mansell"
+     ]
+    },
+    {
+     "name": "Niki Lauda",
+     "entityId": "driver:lauda",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Niki Lauda",
+      "Lauda",
+      "N. Lauda"
+     ]
+    },
+    {
+     "name": "Sebastian Vettel",
+     "entityId": "driver:vettel",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Sebastian Vettel",
+      "Vettel",
+      "S. Vettel"
+     ]
+    },
+    {
+     "name": "Valtteri Bottas",
+     "entityId": "driver:bottas",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Valtteri Bottas",
+      "Bottas",
+      "V. Bottas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "starter_nat:French",
+   "family": "starter_by_nationality",
+   "text": "Name a driver from France who started a Grand Prix",
+   "answerType": "driver",
+   "answerCount": 73,
+   "tierCounts": {
+    "5": 7,
+    "4": 11,
+    "3": 26,
+    "2": 18,
+    "1": 11
+   },
+   "flags": [],
+   "answers": [
+    {
+     "name": "Aldo Gordini",
+     "entityId": "driver:gordini",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Aldo Gordini",
+      "Gordini",
+      "A. Gordini"
+     ]
+    },
+    {
+     "name": "François Mazet",
+     "entityId": "driver:mazet",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "François Mazet",
+      "Mazet",
+      "F. Mazet"
+     ]
+    },
+    {
+     "name": "François Picard",
+     "entityId": "driver:picard",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "François Picard",
+      "Picard",
+      "F. Picard"
+     ]
+    },
+    {
+     "name": "Jean Lucas",
+     "entityId": "driver:lucas",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Jean Lucas",
+      "Lucas",
+      "J. Lucas"
+     ]
+    },
+    {
+     "name": "Marcel Balsa",
+     "entityId": "driver:balsa",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Marcel Balsa",
+      "Balsa",
+      "M. Balsa"
+     ]
+    },
+    {
+     "name": "Mike Sparken",
+     "entityId": "driver:sparken",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Mike Sparken",
+      "Sparken",
+      "M. Sparken"
+     ]
+    },
+    {
+     "name": "Roger Loyer",
+     "entityId": "driver:loyer",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Roger Loyer",
+      "Loyer",
+      "R. Loyer"
+     ]
+    },
+    {
+     "name": "André Guelfi",
+     "entityId": "driver:guelfi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "André Guelfi",
+      "Guelfi",
+      "A. Guelfi"
+     ]
+    },
+    {
+     "name": "Bernard Collomb",
+     "entityId": "driver:collomb",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Bernard Collomb",
+      "Collomb",
+      "B. Collomb"
+     ]
+    },
+    {
+     "name": "Charles Pozzi",
+     "entityId": "driver:pozzi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Charles Pozzi",
+      "Pozzi",
+      "C. Pozzi"
+     ]
+    },
+    {
+     "name": "Eugène Martin",
+     "entityId": "driver:martin",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Eugène Martin",
+      "Martin",
+      "E. Martin"
+     ]
+    },
+    {
+     "name": "Georges Grignard",
+     "entityId": "driver:grignard",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Georges Grignard",
+      "Grignard",
+      "G. Grignard"
+     ]
+    },
+    {
+     "name": "Guy Mairesse",
+     "entityId": "driver:guy_mairesse",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Guy Mairesse",
+      "Mairesse",
+      "G. Mairesse"
+     ]
+    },
+    {
+     "name": "Henri Louveau",
+     "entityId": "driver:louveau",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Henri Louveau",
+      "Louveau",
+      "H. Louveau"
+     ]
+    },
+    {
+     "name": "Jacques Pollet",
+     "entityId": "driver:pollet",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jacques Pollet",
+      "Pollet",
+      "J. Pollet"
+     ]
+    },
+    {
+     "name": "Max Jean",
+     "entityId": "driver:jean",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Max Jean",
+      "Jean",
+      "M. Jean"
+     ]
+    },
+    {
+     "name": "Patrick Gaillard",
+     "entityId": "driver:gaillard",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Patrick Gaillard",
+      "Gaillard",
+      "P. Gaillard"
+     ]
+    },
+    {
+     "name": "Robert La Caze",
+     "entityId": "driver:la_caze",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Robert La Caze",
+      "La Caze",
+      "R. La Caze"
+     ]
+    },
+    {
+     "name": "André Simon",
+     "entityId": "driver:simon",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "André Simon",
+      "Simon",
+      "A. Simon"
+     ]
+    },
+    {
+     "name": "Charles Pic",
+     "entityId": "driver:pic",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Charles Pic",
+      "Pic",
+      "C. Pic"
+     ]
+    },
+    {
+     "name": "Eugène Chaboud",
+     "entityId": "driver:chaboud",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Eugène Chaboud",
+      "Chaboud",
+      "E. Chaboud"
+     ]
+    },
+    {
+     "name": "Franck Lagorce",
+     "entityId": "driver:lagorce",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Franck Lagorce",
+      "Lagorce",
+      "F. Lagorce"
+     ]
+    },
+    {
+     "name": "Franck Montagny",
+     "entityId": "driver:montagny",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Franck Montagny",
+      "Montagny",
+      "F. Montagny"
+     ]
+    },
+    {
+     "name": "François Hesnault",
+     "entityId": "driver:hesnault",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "François Hesnault",
+      "Hesnault",
+      "F. Hesnault"
+     ]
+    },
+    {
+     "name": "François Migault",
+     "entityId": "driver:migault",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "François Migault",
+      "Migault",
+      "F. Migault"
+     ]
+    },
+    {
+     "name": "Guy Ligier",
+     "entityId": "driver:ligier",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Guy Ligier",
+      "Ligier",
+      "G. Ligier"
+     ]
+    },
+    {
+     "name": "Gérard Larrousse",
+     "entityId": "driver:larrousse",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gérard Larrousse",
+      "Larrousse",
+      "G. Larrousse"
+     ]
+    },
+    {
+     "name": "Jean-Christophe Boullion",
+     "entityId": "driver:boullion",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean-Christophe Boullion",
+      "Boullion",
+      "J. Boullion"
+     ]
+    },
+    {
+     "name": "Jean-Louis Schlesser",
+     "entityId": "driver:schlesser",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean-Louis Schlesser",
+      "Schlesser",
+      "J. Schlesser"
+     ]
+    },
+    {
+     "name": "Jean-Marc Gounon",
+     "entityId": "driver:gounon",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean-Marc Gounon",
+      "Gounon",
+      "J. Gounon"
+     ]
+    },
+    {
+     "name": "Jo Schlesser",
+     "entityId": "driver:jo_schlesser",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jo Schlesser",
+      "Schlesser",
+      "J. Schlesser"
+     ]
+    },
+    {
+     "name": "José Dolhem",
+     "entityId": "driver:dolhem",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "José Dolhem",
+      "Dolhem",
+      "J. Dolhem"
+     ]
+    },
+    {
+     "name": "Michel Leclère",
+     "entityId": "driver:leclere",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Michel Leclère",
+      "Leclère",
+      "M. Leclère"
+     ]
+    },
+    {
+     "name": "Olivier Grouillard",
+     "entityId": "driver:grouillard",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Olivier Grouillard",
+      "Grouillard",
+      "O. Grouillard"
+     ]
+    },
+    {
+     "name": "Pascal Fabre",
+     "entityId": "driver:fabre",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pascal Fabre",
+      "Fabre",
+      "P. Fabre"
+     ]
+    },
+    {
+     "name": "Paul Belmondo",
+     "entityId": "driver:belmondo",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Paul Belmondo",
+      "Belmondo",
+      "P. Belmondo"
+     ]
+    },
+    {
+     "name": "Philippe Alliot",
+     "entityId": "driver:alliot",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Philippe Alliot",
+      "Alliot",
+      "P. Alliot"
+     ]
+    },
+    {
+     "name": "Philippe Étancelin",
+     "entityId": "driver:etancelin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Philippe Étancelin",
+      "Étancelin",
+      "P. Étancelin"
+     ]
+    },
+    {
+     "name": "Pierre-Henri Raphanel",
+     "entityId": "driver:raphanel",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pierre-Henri Raphanel",
+      "Raphanel",
+      "P. Raphanel"
+     ]
+    },
+    {
+     "name": "Raymond Sommer",
+     "entityId": "driver:sommer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Raymond Sommer",
+      "Sommer",
+      "R. Sommer"
+     ]
+    },
+    {
+     "name": "Stéphane Sarrazin",
+     "entityId": "driver:sarrazin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Stéphane Sarrazin",
+      "Sarrazin",
+      "S. Sarrazin"
+     ]
+    },
+    {
+     "name": "Yannick Dalmas",
+     "entityId": "driver:dalmas",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Yannick Dalmas",
+      "Dalmas",
+      "Y. Dalmas"
+     ]
+    },
+    {
+     "name": "Yves Cabantous",
+     "entityId": "driver:cabantous",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Yves Cabantous",
+      "Cabantous",
+      "Y. Cabantous"
+     ]
+    },
+    {
+     "name": "Élie Bayol",
+     "entityId": "driver:bayol",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Élie Bayol",
+      "Bayol",
+      "É. Bayol"
+     ]
+    },
+    {
+     "name": "Henri Pescarolo",
+     "entityId": "driver:pescarolo",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Henri Pescarolo",
+      "Pescarolo",
+      "H. Pescarolo"
+     ]
+    },
+    {
+     "name": "Jean Behra",
+     "entityId": "driver:behra",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean Behra",
+      "Behra",
+      "J. Behra"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Beltoise",
+     "entityId": "driver:beltoise",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean-Pierre Beltoise",
+      "Beltoise",
+      "J. Beltoise"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jabouille",
+     "entityId": "driver:jabouille",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean-Pierre Jabouille",
+      "Jabouille",
+      "J. Jabouille"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jarier",
+     "entityId": "driver:jarier",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean-Pierre Jarier",
+      "Jarier",
+      "J. Jarier"
+     ]
+    },
+    {
+     "name": "Jean-Éric Vergne",
+     "entityId": "driver:vergne",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean-Éric Vergne",
+      "Vergne",
+      "J. Vergne"
+     ]
+    },
+    {
+     "name": "Johnny Servoz-Gavin",
+     "entityId": "driver:gavin",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Johnny Servoz-Gavin",
+      "Servoz-Gavin",
+      "J. Servoz-Gavin"
+     ]
+    },
+    {
+     "name": "Jules Bianchi",
+     "entityId": "driver:jules_bianchi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jules Bianchi",
+      "Bianchi",
+      "J. Bianchi"
+     ]
+    },
+    {
+     "name": "Louis Rosier",
+     "entityId": "driver:rosier",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Louis Rosier",
+      "Rosier",
+      "L. Rosier"
+     ]
+    },
+    {
+     "name": "Maurice Trintignant",
+     "entityId": "driver:trintignant",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Maurice Trintignant",
+      "Trintignant",
+      "M. Trintignant"
+     ]
+    },
+    {
+     "name": "Patrick Depailler",
+     "entityId": "driver:depailler",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Patrick Depailler",
+      "Depailler",
+      "P. Depailler"
+     ]
+    },
+    {
+     "name": "Patrick Tambay",
+     "entityId": "driver:tambay",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Patrick Tambay",
+      "Tambay",
+      "P. Tambay"
+     ]
+    },
+    {
+     "name": "Philippe Streiff",
+     "entityId": "driver:streiff",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Philippe Streiff",
+      "Streiff",
+      "P. Streiff"
+     ]
+    },
+    {
+     "name": "Pierre Levegh",
+     "entityId": "driver:levegh",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Pierre Levegh",
+      "Levegh",
+      "P. Levegh"
+     ]
+    },
+    {
+     "name": "Robert Manzon",
+     "entityId": "driver:manzon",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Robert Manzon",
+      "Manzon",
+      "R. Manzon"
+     ]
+    },
+    {
+     "name": "Sébastien Bourdais",
+     "entityId": "driver:bourdais",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Sébastien Bourdais",
+      "Bourdais",
+      "S. Bourdais"
+     ]
+    },
+    {
+     "name": "Éric Bernard",
+     "entityId": "driver:bernard",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Éric Bernard",
+      "Bernard",
+      "É. Bernard"
+     ]
+    },
+    {
+     "name": "Érik Comas",
+     "entityId": "driver:comas",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Érik Comas",
+      "Comas",
+      "É. Comas"
+     ]
+    },
+    {
+     "name": "Alain Prost",
+     "entityId": "driver:prost",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Alain Prost",
+      "Prost",
+      "A. Prost"
+     ]
+    },
+    {
+     "name": "Didier Pironi",
+     "entityId": "driver:pironi",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Didier Pironi",
+      "Pironi",
+      "D. Pironi"
+     ]
+    },
+    {
+     "name": "Esteban Ocon",
+     "entityId": "driver:ocon",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Esteban Ocon",
+      "Ocon",
+      "E. Ocon"
+     ]
+    },
+    {
+     "name": "François Cevert",
+     "entityId": "driver:cevert",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "François Cevert",
+      "Cevert",
+      "F. Cevert"
+     ]
+    },
+    {
+     "name": "Isack Hadjar",
+     "entityId": "driver:hadjar",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Isack Hadjar",
+      "Hadjar",
+      "I. Hadjar"
+     ]
+    },
+    {
+     "name": "Jacques Laffite",
+     "entityId": "driver:laffite",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jacques Laffite",
+      "Laffite",
+      "J. Laffite"
+     ]
+    },
+    {
+     "name": "Jean Alesi",
+     "entityId": "driver:alesi",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jean Alesi",
+      "Alesi",
+      "J. Alesi"
+     ]
+    },
+    {
+     "name": "Olivier Panis",
+     "entityId": "driver:panis",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Olivier Panis",
+      "Panis",
+      "O. Panis"
+     ]
+    },
+    {
+     "name": "Pierre Gasly",
+     "entityId": "driver:gasly",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Pierre Gasly",
+      "Gasly",
+      "P. Gasly"
+     ]
+    },
+    {
+     "name": "René Arnoux",
+     "entityId": "driver:arnoux",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "René Arnoux",
+      "Arnoux",
+      "R. Arnoux"
+     ]
+    },
+    {
+     "name": "Romain Grosjean",
+     "entityId": "driver:grosjean",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Romain Grosjean",
+      "Grosjean",
+      "R. Grosjean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "winner_of:german_grand_prix",
+   "family": "winner_of_gp",
+   "text": "Name a driver who won the German Grand Prix",
+   "answerType": "driver",
+   "answerCount": 41,
+   "tierCounts": {
+    "5": 4,
+    "4": 6,
+    "3": 14,
+    "2": 10,
+    "1": 7
+   },
+   "flags": [],
+   "answers": [
+    {
+     "name": "Jacques Laffite",
+     "entityId": "driver:laffite",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Jacques Laffite",
+      "Laffite",
+      "J. Laffite"
+     ]
+    },
+    {
+     "name": "Patrick Tambay",
+     "entityId": "driver:tambay",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Patrick Tambay",
+      "Tambay",
+      "P. Tambay"
+     ]
+    },
+    {
+     "name": "René Arnoux",
+     "entityId": "driver:arnoux",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "René Arnoux",
+      "Arnoux",
+      "R. Arnoux"
+     ]
+    },
+    {
+     "name": "Tony Brooks",
+     "entityId": "driver:brooks",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Tony Brooks",
+      "Brooks",
+      "T. Brooks"
+     ]
+    },
+    {
+     "name": "Carlos Reutemann",
+     "entityId": "driver:reutemann",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Carlos Reutemann",
+      "Reutemann",
+      "C. Reutemann"
+     ]
+    },
+    {
+     "name": "Clay Regazzoni",
+     "entityId": "driver:regazzoni",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Clay Regazzoni",
+      "Regazzoni",
+      "C. Regazzoni"
+     ]
+    },
+    {
+     "name": "Denny Hulme",
+     "entityId": "driver:hulme",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Denny Hulme",
+      "Hulme",
+      "D. Hulme"
+     ]
+    },
+    {
+     "name": "Jacky Ickx",
+     "entityId": "driver:ickx",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jacky Ickx",
+      "Ickx",
+      "J. Ickx"
+     ]
+    },
+    {
+     "name": "Michele Alboreto",
+     "entityId": "driver:alboreto",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Michele Alboreto",
+      "Alboreto",
+      "M. Alboreto"
+     ]
+    },
+    {
+     "name": "Nino Farina",
+     "entityId": "driver:farina",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Nino Farina",
+      "Farina",
+      "N. Farina"
+     ]
+    },
+    {
+     "name": "Alan Jones",
+     "entityId": "driver:jones",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Alan Jones",
+      "Jones",
+      "A. Jones"
+     ]
+    },
+    {
+     "name": "Alberto Ascari",
+     "entityId": "driver:ascari",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Alberto Ascari",
+      "Ascari",
+      "A. Ascari"
+     ]
+    },
+    {
+     "name": "Eddie Irvine",
+     "entityId": "driver:irvine",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Eddie Irvine",
+      "Irvine",
+      "E. Irvine"
+     ]
+    },
+    {
+     "name": "Gerhard Berger",
+     "entityId": "driver:berger",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gerhard Berger",
+      "Berger",
+      "G. Berger"
+     ]
+    },
+    {
+     "name": "Graham Hill",
+     "entityId": "driver:hill",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Graham Hill",
+      "Hill",
+      "G. Hill"
+     ]
+    },
+    {
+     "name": "Jack Brabham",
+     "entityId": "driver:jack_brabham",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jack Brabham",
+      "Brabham",
+      "J. Brabham"
+     ]
+    },
+    {
+     "name": "Jim Clark",
+     "entityId": "driver:clark",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jim Clark",
+      "Clark",
+      "J. Clark"
+     ]
+    },
+    {
+     "name": "Jochen Rindt",
+     "entityId": "driver:rindt",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jochen Rindt",
+      "Rindt",
+      "J. Rindt"
+     ]
+    },
+    {
+     "name": "John Surtees",
+     "entityId": "driver:surtees",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "John Surtees",
+      "Surtees",
+      "J. Surtees"
+     ]
+    },
+    {
+     "name": "Juan Pablo Montoya",
+     "entityId": "driver:montoya",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Juan Pablo Montoya",
+      "Pablo Montoya",
+      "J. Pablo Montoya"
+     ]
+    },
+    {
+     "name": "Mark Webber",
+     "entityId": "driver:webber",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mark Webber",
+      "Webber",
+      "M. Webber"
+     ]
+    },
+    {
+     "name": "Ralf Schumacher",
+     "entityId": "driver:ralf_schumacher",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ralf Schumacher",
+      "Schumacher",
+      "R. Schumacher"
+     ]
+    },
+    {
+     "name": "Rubens Barrichello",
+     "entityId": "driver:barrichello",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Rubens Barrichello",
+      "Barrichello",
+      "R. Barrichello"
+     ]
+    },
+    {
+     "name": "Stirling Moss",
+     "entityId": "driver:moss",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Stirling Moss",
+      "Moss",
+      "S. Moss"
+     ]
+    },
+    {
+     "name": "Alain Prost",
+     "entityId": "driver:prost",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alain Prost",
+      "Prost",
+      "A. Prost"
+     ]
+    },
+    {
+     "name": "Damon Hill",
+     "entityId": "driver:damon_hill",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Damon Hill",
+      "Hill",
+      "D. Hill"
+     ]
+    },
+    {
+     "name": "Jackie Stewart",
+     "entityId": "driver:stewart",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jackie Stewart",
+      "Stewart",
+      "J. Stewart"
+     ]
+    },
+    {
+     "name": "James Hunt",
+     "entityId": "driver:hunt",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "James Hunt",
+      "Hunt",
+      "J. Hunt"
+     ]
+    },
+    {
+     "name": "Juan Fangio",
+     "entityId": "driver:fangio",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Juan Fangio",
+      "Fangio",
+      "J. Fangio"
+     ]
+    },
+    {
+     "name": "Mario Andretti",
+     "entityId": "driver:mario_andretti",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mario Andretti",
+      "Andretti",
+      "M. Andretti"
+     ]
+    },
+    {
+     "name": "Mika Häkkinen",
+     "entityId": "driver:hakkinen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mika Häkkinen",
+      "Häkkinen",
+      "M. Häkkinen"
+     ]
+    },
+    {
+     "name": "Nelson Piquet",
+     "entityId": "driver:piquet",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nelson Piquet",
+      "Piquet",
+      "N. Piquet"
+     ]
+    },
+    {
+     "name": "Nico Rosberg",
+     "entityId": "driver:rosberg",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nico Rosberg",
+      "Rosberg",
+      "N. Rosberg"
+     ]
+    },
+    {
+     "name": "Nigel Mansell",
+     "entityId": "driver:mansell",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nigel Mansell",
+      "Mansell",
+      "N. Mansell"
+     ]
+    },
+    {
+     "name": "Ayrton Senna",
+     "entityId": "driver:senna",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Ayrton Senna",
+      "Senna",
+      "A. Senna"
+     ]
+    },
+    {
+     "name": "Fernando Alonso",
+     "entityId": "driver:alonso",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Fernando Alonso",
+      "Alonso",
+      "F. Alonso"
+     ]
+    },
+    {
+     "name": "Lewis Hamilton",
+     "entityId": "driver:hamilton",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lewis Hamilton",
+      "Hamilton",
+      "L. Hamilton"
+     ]
+    },
+    {
+     "name": "Max Verstappen",
+     "entityId": "driver:max_verstappen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Max Verstappen",
+      "Verstappen",
+      "M. Verstappen"
+     ]
+    },
+    {
+     "name": "Michael Schumacher",
+     "entityId": "driver:michael_schumacher",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Michael Schumacher",
+      "Schumacher",
+      "M. Schumacher"
+     ]
+    },
+    {
+     "name": "Niki Lauda",
+     "entityId": "driver:lauda",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Niki Lauda",
+      "Lauda",
+      "N. Lauda"
+     ]
+    },
+    {
+     "name": "Sebastian Vettel",
+     "entityId": "driver:vettel",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Sebastian Vettel",
+      "Vettel",
+      "S. Vettel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "started_gp:austrian_grand_prix",
+   "family": "started_gp",
+   "text": "Name a driver who started the Austrian Grand Prix",
+   "answerType": "driver",
+   "answerCount": 245,
+   "tierCounts": {
+    "5": 24,
+    "4": 37,
+    "3": 86,
+    "2": 61,
+    "1": 37
+   },
+   "flags": [],
+   "answers": [
+    {
+     "name": "Alessandro Pesenti-Rossi",
+     "entityId": "driver:pesenti_rossi",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Alessandro Pesenti-Rossi",
+      "Pesenti-Rossi",
+      "A. Pesenti-Rossi"
+     ]
+    },
+    {
+     "name": "Allen Berg",
+     "entityId": "driver:berg",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Allen Berg",
+      "Berg",
+      "A. Berg"
+     ]
+    },
+    {
+     "name": "Bob Evans",
+     "entityId": "driver:evans",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Bob Evans",
+      "Evans",
+      "B. Evans"
+     ]
+    },
+    {
+     "name": "Brian Henton",
+     "entityId": "driver:henton",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Brian Henton",
+      "Henton",
+      "B. Henton"
+     ]
+    },
+    {
+     "name": "Corrado Fabi",
+     "entityId": "driver:corrado_fabi",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Corrado Fabi",
+      "Fabi",
+      "C. Fabi"
+     ]
+    },
+    {
+     "name": "David Walker",
+     "entityId": "driver:walker",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "David Walker",
+      "Walker",
+      "D. Walker"
+     ]
+    },
+    {
+     "name": "Dieter Quester",
+     "entityId": "driver:quester",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Dieter Quester",
+      "Quester",
+      "D. Quester"
+     ]
+    },
+    {
+     "name": "François Hesnault",
+     "entityId": "driver:hesnault",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "François Hesnault",
+      "Hesnault",
+      "F. Hesnault"
+     ]
+    },
+    {
+     "name": "François Migault",
+     "entityId": "driver:migault",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "François Migault",
+      "Migault",
+      "F. Migault"
+     ]
+    },
+    {
+     "name": "George Eaton",
+     "entityId": "driver:eaton",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "George Eaton",
+      "Eaton",
+      "G. Eaton"
+     ]
+    },
+    {
+     "name": "Hans Binder",
+     "entityId": "driver:binder",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Hans Binder",
+      "Binder",
+      "H. Binder"
+     ]
+    },
+    {
+     "name": "Howden Ganley",
+     "entityId": "driver:ganley",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Howden Ganley",
+      "Ganley",
+      "H. Ganley"
+     ]
+    },
+    {
+     "name": "Huub Rothengatter",
+     "entityId": "driver:rothengatter",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Huub Rothengatter",
+      "Rothengatter",
+      "H. Rothengatter"
+     ]
+    },
+    {
+     "name": "Ian Ashley",
+     "entityId": "driver:ashley",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Ian Ashley",
+      "Ashley",
+      "I. Ashley"
+     ]
+    },
+    {
+     "name": "Jo Vonlanthen",
+     "entityId": "driver:vonlanthen",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Jo Vonlanthen",
+      "Vonlanthen",
+      "J. Vonlanthen"
+     ]
+    },
+    {
+     "name": "Nanni Galli",
+     "entityId": "driver:galli",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Nanni Galli",
+      "Galli",
+      "N. Galli"
+     ]
+    },
+    {
+     "name": "Pascal Fabre",
+     "entityId": "driver:fabre",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Pascal Fabre",
+      "Fabre",
+      "P. Fabre"
+     ]
+    },
+    {
+     "name": "Patrick Gaillard",
+     "entityId": "driver:gaillard",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Patrick Gaillard",
+      "Gaillard",
+      "P. Gaillard"
+     ]
+    },
+    {
+     "name": "Patrick Nève",
+     "entityId": "driver:neve",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Patrick Nève",
+      "Nève",
+      "P. Nève"
+     ]
+    },
+    {
+     "name": "Roelof Wunderink",
+     "entityId": "driver:wunderink",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Roelof Wunderink",
+      "Wunderink",
+      "R. Wunderink"
+     ]
+    },
+    {
+     "name": "Siegfried Stohr",
+     "entityId": "driver:stohr",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Siegfried Stohr",
+      "Stohr",
+      "S. Stohr"
+     ]
+    },
+    {
+     "name": "Silvio Moser",
+     "entityId": "driver:moser",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Silvio Moser",
+      "Moser",
+      "S. Moser"
+     ]
+    },
+    {
+     "name": "Tommy Byrne",
+     "entityId": "driver:byrne",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Tommy Byrne",
+      "Byrne",
+      "T. Byrne"
+     ]
+    },
+    {
+     "name": "Trevor Taylor",
+     "entityId": "driver:trevor_taylor",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Trevor Taylor",
+      "Taylor",
+      "T. Taylor"
+     ]
+    },
+    {
+     "name": "Alex Caffi",
+     "entityId": "driver:caffi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Alex Caffi",
+      "Caffi",
+      "A. Caffi"
+     ]
+    },
+    {
+     "name": "Andrea de Adamich",
+     "entityId": "driver:adamich",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Andrea de Adamich",
+      "de Adamich",
+      "A. de Adamich"
+     ]
+    },
+    {
+     "name": "Brett Lunger",
+     "entityId": "driver:lunger",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Brett Lunger",
+      "Lunger",
+      "B. Lunger"
+     ]
+    },
+    {
+     "name": "Chico Serra",
+     "entityId": "driver:serra",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Chico Serra",
+      "Serra",
+      "C. Serra"
+     ]
+    },
+    {
+     "name": "Christian Danner",
+     "entityId": "driver:danner",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Christian Danner",
+      "Danner",
+      "C. Danner"
+     ]
+    },
+    {
+     "name": "David Hobbs",
+     "entityId": "driver:hobbs",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "David Hobbs",
+      "Hobbs",
+      "D. Hobbs"
+     ]
+    },
+    {
+     "name": "Eliseo Salazar",
+     "entityId": "driver:salazar",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Eliseo Salazar",
+      "Salazar",
+      "E. Salazar"
+     ]
+    },
+    {
+     "name": "Emilio de Villota",
+     "entityId": "driver:villota",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Emilio de Villota",
+      "de Villota",
+      "E. de Villota"
+     ]
+    },
+    {
+     "name": "Esteban Tuero",
+     "entityId": "driver:tuero",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Esteban Tuero",
+      "Tuero",
+      "E. Tuero"
+     ]
+    },
+    {
+     "name": "Gastón Mazzacane",
+     "entityId": "driver:mazzacane",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Gastón Mazzacane",
+      "Mazzacane",
+      "G. Mazzacane"
+     ]
+    },
+    {
+     "name": "Gijs van Lennep",
+     "entityId": "driver:lennep",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Gijs van Lennep",
+      "van Lennep",
+      "G. van Lennep"
+     ]
+    },
+    {
+     "name": "Harald Ertl",
+     "entityId": "driver:ertl",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Harald Ertl",
+      "Ertl",
+      "H. Ertl"
+     ]
+    },
+    {
+     "name": "Hector Rebaque",
+     "entityId": "driver:rebaque",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Hector Rebaque",
+      "Rebaque",
+      "H. Rebaque"
+     ]
+    },
+    {
+     "name": "Ian Scheckter",
+     "entityId": "driver:ian_scheckter",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Ian Scheckter",
+      "Scheckter",
+      "I. Scheckter"
+     ]
+    },
+    {
+     "name": "Ignazio Giunti",
+     "entityId": "driver:giunti",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Ignazio Giunti",
+      "Giunti",
+      "I. Giunti"
+     ]
+    },
+    {
+     "name": "Jan Lammers",
+     "entityId": "driver:lammers",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jan Lammers",
+      "Lammers",
+      "J. Lammers"
+     ]
+    },
+    {
+     "name": "Jo Gartner",
+     "entityId": "driver:gartner",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jo Gartner",
+      "Gartner",
+      "J. Gartner"
+     ]
+    },
+    {
+     "name": "John Miles",
+     "entityId": "driver:miles",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "John Miles",
+      "Miles",
+      "J. Miles"
+     ]
+    },
+    {
+     "name": "Kenny Acheson",
+     "entityId": "driver:acheson",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Kenny Acheson",
+      "Acheson",
+      "K. Acheson"
+     ]
+    },
+    {
+     "name": "Loris Kessel",
+     "entityId": "driver:kessel",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Loris Kessel",
+      "Kessel",
+      "L. Kessel"
+     ]
+    },
+    {
+     "name": "Luciano Burti",
+     "entityId": "driver:burti",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Luciano Burti",
+      "Burti",
+      "L. Burti"
+     ]
+    },
+    {
+     "name": "Manfred Winkelhock",
+     "entityId": "driver:manfred_winkelhock",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Manfred Winkelhock",
+      "Winkelhock",
+      "M. Winkelhock"
+     ]
+    },
+    {
+     "name": "Mauro Baldi",
+     "entityId": "driver:baldi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Mauro Baldi",
+      "Baldi",
+      "M. Baldi"
+     ]
+    },
+    {
+     "name": "Mike Beuttler",
+     "entityId": "driver:beuttler",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Mike Beuttler",
+      "Beuttler",
+      "M. Beuttler"
+     ]
+    },
+    {
+     "name": "Philippe Alliot",
+     "entityId": "driver:alliot",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Philippe Alliot",
+      "Alliot",
+      "P. Alliot"
+     ]
+    },
+    {
+     "name": "Piercarlo Ghinzani",
+     "entityId": "driver:ghinzani",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Piercarlo Ghinzani",
+      "Ghinzani",
+      "P. Ghinzani"
+     ]
+    },
+    {
+     "name": "Ricardo Rosset",
+     "entityId": "driver:rosset",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Ricardo Rosset",
+      "Rosset",
+      "R. Rosset"
+     ]
+    },
+    {
+     "name": "Rikky von Opel",
+     "entityId": "driver:opel",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Rikky von Opel",
+      "von Opel",
+      "R. von Opel"
+     ]
+    },
+    {
+     "name": "Roberto Guerrero",
+     "entityId": "driver:guerrero",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Roberto Guerrero",
+      "Guerrero",
+      "R. Guerrero"
+     ]
+    },
+    {
+     "name": "Rupert Keegan",
+     "entityId": "driver:keegan",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Rupert Keegan",
+      "Keegan",
+      "R. Keegan"
+     ]
+    },
+    {
+     "name": "Shinji Nakano",
+     "entityId": "driver:nakano",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Shinji Nakano",
+      "Nakano",
+      "S. Nakano"
+     ]
+    },
+    {
+     "name": "Slim Borgudd",
+     "entityId": "driver:borgudd",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Slim Borgudd",
+      "Borgudd",
+      "S. Borgudd"
+     ]
+    },
+    {
+     "name": "Tarso Marques",
+     "entityId": "driver:marques",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Tarso Marques",
+      "Marques",
+      "T. Marques"
+     ]
+    },
+    {
+     "name": "Tony Brise",
+     "entityId": "driver:brise",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Tony Brise",
+      "Brise",
+      "T. Brise"
+     ]
+    },
+    {
+     "name": "Toranosuke Takagi",
+     "entityId": "driver:takagi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Toranosuke Takagi",
+      "Takagi",
+      "T. Takagi"
+     ]
+    },
+    {
+     "name": "Vern Schuppan",
+     "entityId": "driver:schuppan",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Vern Schuppan",
+      "Schuppan",
+      "V. Schuppan"
+     ]
+    },
+    {
+     "name": "Wilson Fittipaldi",
+     "entityId": "driver:wilson_fittipaldi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Wilson Fittipaldi",
+      "Fittipaldi",
+      "W. Fittipaldi"
+     ]
+    },
+    {
+     "name": "Adrian Sutil",
+     "entityId": "driver:sutil",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Adrian Sutil",
+      "Sutil",
+      "A. Sutil"
+     ]
+    },
+    {
+     "name": "Adrián Campos",
+     "entityId": "driver:campos",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Adrián Campos",
+      "Campos",
+      "A. Campos"
+     ]
+    },
+    {
+     "name": "Alessandro Zanardi",
+     "entityId": "driver:zanardi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Alessandro Zanardi",
+      "Zanardi",
+      "A. Zanardi"
+     ]
+    },
+    {
+     "name": "Alex Yoong",
+     "entityId": "driver:yoong",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Alex Yoong",
+      "Yoong",
+      "A. Yoong"
+     ]
+    },
+    {
+     "name": "Allan McNish",
+     "entityId": "driver:mcnish",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Allan McNish",
+      "McNish",
+      "A. McNish"
+     ]
+    },
+    {
+     "name": "Antonio Giovinazzi",
+     "entityId": "driver:giovinazzi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Antonio Giovinazzi",
+      "Giovinazzi",
+      "A. Giovinazzi"
+     ]
+    },
+    {
+     "name": "Antônio Pizzonia",
+     "entityId": "driver:pizzonia",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Antônio Pizzonia",
+      "Pizzonia",
+      "A. Pizzonia"
+     ]
+    },
+    {
+     "name": "Arturo Merzario",
+     "entityId": "driver:merzario",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Arturo Merzario",
+      "Merzario",
+      "A. Merzario"
+     ]
+    },
+    {
+     "name": "Arvid Lindblad",
+     "entityId": "driver:arvid_lindblad",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Arvid Lindblad",
+      "Lindblad",
+      "A. Lindblad"
+     ]
+    },
+    {
+     "name": "Bob Anderson",
+     "entityId": "driver:anderson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Bob Anderson",
+      "Anderson",
+      "B. Anderson"
+     ]
+    },
+    {
+     "name": "Brendon Hartley",
+     "entityId": "driver:brendon_hartley",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Brendon Hartley",
+      "Hartley",
+      "B. Hartley"
+     ]
+    },
+    {
+     "name": "Bruno Giacomelli",
+     "entityId": "driver:giacomelli",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Bruno Giacomelli",
+      "Giacomelli",
+      "B. Giacomelli"
+     ]
+    },
+    {
+     "name": "Carlos Pace",
+     "entityId": "driver:pace",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Carlos Pace",
+      "Pace",
+      "C. Pace"
+     ]
+    },
+    {
+     "name": "Cristiano da Matta",
+     "entityId": "driver:matta",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Cristiano da Matta",
+      "da Matta",
+      "C. da Matta"
+     ]
+    },
+    {
+     "name": "Danny Sullivan",
+     "entityId": "driver:sullivan",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Danny Sullivan",
+      "Sullivan",
+      "D. Sullivan"
+     ]
+    },
+    {
+     "name": "Derek Daly",
+     "entityId": "driver:daly",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Derek Daly",
+      "Daly",
+      "D. Daly"
+     ]
+    },
+    {
+     "name": "Derek Warwick",
+     "entityId": "driver:warwick",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Derek Warwick",
+      "Warwick",
+      "D. Warwick"
+     ]
+    },
+    {
+     "name": "Eddie Cheever",
+     "entityId": "driver:cheever",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Eddie Cheever",
+      "Cheever",
+      "E. Cheever"
+     ]
+    },
+    {
+     "name": "Enrique Bernoldi",
+     "entityId": "driver:bernoldi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Enrique Bernoldi",
+      "Bernoldi",
+      "E. Bernoldi"
+     ]
+    },
+    {
+     "name": "Esteban Gutiérrez",
+     "entityId": "driver:gutierrez",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Esteban Gutiérrez",
+      "Gutiérrez",
+      "E. Gutiérrez"
+     ]
+    },
+    {
+     "name": "Felipe Nasr",
+     "entityId": "driver:nasr",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Felipe Nasr",
+      "Nasr",
+      "F. Nasr"
+     ]
+    },
+    {
+     "name": "Franco Colapinto",
+     "entityId": "driver:colapinto",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Franco Colapinto",
+      "Colapinto",
+      "F. Colapinto"
+     ]
+    },
+    {
+     "name": "Gabriel Bortoleto",
+     "entityId": "driver:bortoleto",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gabriel Bortoleto",
+      "Bortoleto",
+      "G. Bortoleto"
+     ]
+    },
+    {
+     "name": "George Follmer",
+     "entityId": "driver:follmer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "George Follmer",
+      "Follmer",
+      "G. Follmer"
+     ]
+    },
+    {
+     "name": "Giancarlo Baghetti",
+     "entityId": "driver:baghetti",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Giancarlo Baghetti",
+      "Baghetti",
+      "G. Baghetti"
+     ]
+    },
+    {
+     "name": "Gianni Morbidelli",
+     "entityId": "driver:morbidelli",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gianni Morbidelli",
+      "Morbidelli",
+      "G. Morbidelli"
+     ]
+    },
+    {
+     "name": "Guanyu Zhou",
+     "entityId": "driver:zhou",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Guanyu Zhou",
+      "Zhou",
+      "G. Zhou"
+     ]
+    },
+    {
+     "name": "Gunnar Nilsson",
+     "entityId": "driver:nilsson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gunnar Nilsson",
+      "Nilsson",
+      "G. Nilsson"
+     ]
+    },
+    {
+     "name": "Hans-Joachim Stuck",
+     "entityId": "driver:stuck",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Hans-Joachim Stuck",
+      "Stuck",
+      "H. Stuck"
+     ]
+    },
+    {
+     "name": "Helmut Marko",
+     "entityId": "driver:marko",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Helmut Marko",
+      "Marko",
+      "H. Marko"
+     ]
+    },
+    {
+     "name": "Henri Pescarolo",
+     "entityId": "driver:pescarolo",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Henri Pescarolo",
+      "Pescarolo",
+      "H. Pescarolo"
+     ]
+    },
+    {
+     "name": "Innes Ireland",
+     "entityId": "driver:ireland",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Innes Ireland",
+      "Ireland",
+      "I. Ireland"
+     ]
+    },
+    {
+     "name": "Ivan Capelli",
+     "entityId": "driver:capelli",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ivan Capelli",
+      "Capelli",
+      "I. Capelli"
+     ]
+    },
+    {
+     "name": "Jackie Oliver",
+     "entityId": "driver:oliver",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jackie Oliver",
+      "Oliver",
+      "J. Oliver"
+     ]
+    },
+    {
+     "name": "Jan Magnussen",
+     "entityId": "driver:magnussen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jan Magnussen",
+      "Magnussen",
+      "J. Magnussen"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Beltoise",
+     "entityId": "driver:beltoise",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean-Pierre Beltoise",
+      "Beltoise",
+      "J. Beltoise"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jabouille",
+     "entityId": "driver:jabouille",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean-Pierre Jabouille",
+      "Jabouille",
+      "J. Jabouille"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jarier",
+     "entityId": "driver:jarier",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean-Pierre Jarier",
+      "Jarier",
+      "J. Jarier"
+     ]
+    },
+    {
+     "name": "Jean-Éric Vergne",
+     "entityId": "driver:vergne",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jean-Éric Vergne",
+      "Vergne",
+      "J. Vergne"
+     ]
+    },
+    {
+     "name": "Jo Bonnier",
+     "entityId": "driver:bonnier",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jo Bonnier",
+      "Bonnier",
+      "J. Bonnier"
+     ]
+    },
+    {
+     "name": "Jo Siffert",
+     "entityId": "driver:siffert",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jo Siffert",
+      "Siffert",
+      "J. Siffert"
+     ]
+    },
+    {
+     "name": "Johnny Dumfries",
+     "entityId": "driver:dumfries",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Johnny Dumfries",
+      "Dumfries",
+      "J. Dumfries"
+     ]
+    },
+    {
+     "name": "Jolyon Palmer",
+     "entityId": "driver:jolyon_palmer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jolyon Palmer",
+      "Palmer",
+      "J. Palmer"
+     ]
+    },
+    {
+     "name": "Jonathan Palmer",
+     "entityId": "driver:palmer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jonathan Palmer",
+      "Palmer",
+      "J. Palmer"
+     ]
+    },
+    {
+     "name": "Jules Bianchi",
+     "entityId": "driver:jules_bianchi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jules Bianchi",
+      "Bianchi",
+      "J. Bianchi"
+     ]
+    },
+    {
+     "name": "Justin Wilson",
+     "entityId": "driver:wilson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Justin Wilson",
+      "Wilson",
+      "J. Wilson"
+     ]
+    },
+    {
+     "name": "Lella Lombardi",
+     "entityId": "driver:lombardi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Lella Lombardi",
+      "Lombardi",
+      "L. Lombardi"
+     ]
+    },
+    {
+     "name": "Liam Lawson",
+     "entityId": "driver:lawson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Liam Lawson",
+      "Lawson",
+      "L. Lawson"
+     ]
+    },
+    {
+     "name": "Logan Sargeant",
+     "entityId": "driver:sargeant",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Logan Sargeant",
+      "Sargeant",
+      "L. Sargeant"
+     ]
+    },
+    {
+     "name": "Luca Badoer",
+     "entityId": "driver:badoer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Luca Badoer",
+      "Badoer",
+      "L. Badoer"
+     ]
+    },
+    {
+     "name": "Marc Gené",
+     "entityId": "driver:gene",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Marc Gené",
+      "Gené",
+      "M. Gené"
+     ]
+    },
+    {
+     "name": "Marc Surer",
+     "entityId": "driver:surer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Marc Surer",
+      "Surer",
+      "M. Surer"
+     ]
+    },
+    {
+     "name": "Marcus Ericsson",
+     "entityId": "driver:ericsson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Marcus Ericsson",
+      "Ericsson",
+      "M. Ericsson"
+     ]
+    },
+    {
+     "name": "Mark Donohue",
+     "entityId": "driver:donohue",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mark Donohue",
+      "Donohue",
+      "M. Donohue"
+     ]
+    },
+    {
+     "name": "Max Chilton",
+     "entityId": "driver:chilton",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Max Chilton",
+      "Chilton",
+      "M. Chilton"
+     ]
+    },
+    {
+     "name": "Mick Schumacher",
+     "entityId": "driver:mick_schumacher",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mick Schumacher",
+      "Schumacher",
+      "M. Schumacher"
+     ]
+    },
+    {
+     "name": "Mike Spence",
+     "entityId": "driver:spence",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mike Spence",
+      "Spence",
+      "M. Spence"
+     ]
+    },
+    {
+     "name": "Nicholas Latifi",
+     "entityId": "driver:latifi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nicholas Latifi",
+      "Latifi",
+      "N. Latifi"
+     ]
+    },
+    {
+     "name": "Nikita Mazepin",
+     "entityId": "driver:mazepin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nikita Mazepin",
+      "Mazepin",
+      "N. Mazepin"
+     ]
+    },
+    {
+     "name": "Nyck de Vries",
+     "entityId": "driver:de_vries",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nyck de Vries",
+      "de Vries",
+      "N. de Vries"
+     ]
+    },
+    {
+     "name": "Oliver Bearman",
+     "entityId": "driver:bearman",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Oliver Bearman",
+      "Bearman",
+      "O. Bearman"
+     ]
+    },
+    {
+     "name": "Pascal Wehrlein",
+     "entityId": "driver:wehrlein",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pascal Wehrlein",
+      "Wehrlein",
+      "P. Wehrlein"
+     ]
+    },
+    {
+     "name": "Pedro Diniz",
+     "entityId": "driver:diniz",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pedro Diniz",
+      "Diniz",
+      "P. Diniz"
+     ]
+    },
+    {
+     "name": "Pedro Rodríguez",
+     "entityId": "driver:rodriguez",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pedro Rodríguez",
+      "Rodríguez",
+      "P. Rodríguez"
+     ]
+    },
+    {
+     "name": "Pedro de la Rosa",
+     "entityId": "driver:rosa",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pedro de la Rosa",
+      "de la Rosa",
+      "P. de la Rosa"
+     ]
+    },
+    {
+     "name": "Peter Gethin",
+     "entityId": "driver:gethin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Peter Gethin",
+      "Gethin",
+      "P. Gethin"
+     ]
+    },
+    {
+     "name": "Philippe Streiff",
+     "entityId": "driver:streiff",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Philippe Streiff",
+      "Streiff",
+      "P. Streiff"
+     ]
+    },
+    {
+     "name": "Pierluigi Martini",
+     "entityId": "driver:martini",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pierluigi Martini",
+      "Martini",
+      "P. Martini"
+     ]
+    },
+    {
+     "name": "Ralph Firman",
+     "entityId": "driver:firman",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ralph Firman",
+      "Firman",
+      "R. Firman"
+     ]
+    },
+    {
+     "name": "Reine Wisell",
+     "entityId": "driver:wisell",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Reine Wisell",
+      "Wisell",
+      "R. Wisell"
+     ]
+    },
+    {
+     "name": "Ricardo Zonta",
+     "entityId": "driver:zonta",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ricardo Zonta",
+      "Zonta",
+      "R. Zonta"
+     ]
+    },
+    {
+     "name": "Richie Ginther",
+     "entityId": "driver:ginther",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Richie Ginther",
+      "Ginther",
+      "R. Ginther"
+     ]
+    },
+    {
+     "name": "Rio Haryanto",
+     "entityId": "driver:haryanto",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Rio Haryanto",
+      "Haryanto",
+      "R. Haryanto"
+     ]
+    },
+    {
+     "name": "Roberto Merhi",
+     "entityId": "driver:merhi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Roberto Merhi",
+      "Merhi",
+      "R. Merhi"
+     ]
+    },
+    {
+     "name": "Rolf Stommelen",
+     "entityId": "driver:stommelen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Rolf Stommelen",
+      "Stommelen",
+      "R. Stommelen"
+     ]
+    },
+    {
+     "name": "Satoru Nakajima",
+     "entityId": "driver:satoru_nakajima",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Satoru Nakajima",
+      "Nakajima",
+      "S. Nakajima"
+     ]
+    },
+    {
+     "name": "Sergey Sirotkin",
+     "entityId": "driver:sirotkin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Sergey Sirotkin",
+      "Sirotkin",
+      "S. Sirotkin"
+     ]
+    },
+    {
+     "name": "Stefan Bellof",
+     "entityId": "driver:bellof",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Stefan Bellof",
+      "Bellof",
+      "S. Bellof"
+     ]
+    },
+    {
+     "name": "Stoffel Vandoorne",
+     "entityId": "driver:vandoorne",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Stoffel Vandoorne",
+      "Vandoorne",
+      "S. Vandoorne"
+     ]
+    },
+    {
+     "name": "Teo Fabi",
+     "entityId": "driver:fabi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Teo Fabi",
+      "Fabi",
+      "T. Fabi"
+     ]
+    },
+    {
+     "name": "Tim Schenken",
+     "entityId": "driver:schenken",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Tim Schenken",
+      "Schenken",
+      "T. Schenken"
+     ]
+    },
+    {
+     "name": "Tony Maggs",
+     "entityId": "driver:maggs",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Tony Maggs",
+      "Maggs",
+      "T. Maggs"
+     ]
+    },
+    {
+     "name": "Ukyo Katayama",
+     "entityId": "driver:katayama",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ukyo Katayama",
+      "Katayama",
+      "U. Katayama"
+     ]
+    },
+    {
+     "name": "Vittorio Brambilla",
+     "entityId": "driver:brambilla",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Vittorio Brambilla",
+      "Brambilla",
+      "V. Brambilla"
+     ]
+    },
+    {
+     "name": "Will Stevens",
+     "entityId": "driver:stevens",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Will Stevens",
+      "Stevens",
+      "W. Stevens"
+     ]
+    },
+    {
+     "name": "Yuki Tsunoda",
+     "entityId": "driver:tsunoda",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Yuki Tsunoda",
+      "Tsunoda",
+      "Y. Tsunoda"
+     ]
+    },
+    {
+     "name": "Alan Jones",
+     "entityId": "driver:jones",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alan Jones",
+      "Jones",
+      "A. Jones"
+     ]
+    },
+    {
+     "name": "Alessandro Nannini",
+     "entityId": "driver:nannini",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alessandro Nannini",
+      "Nannini",
+      "A. Nannini"
+     ]
+    },
+    {
+     "name": "Alexander Albon",
+     "entityId": "driver:albon",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alexander Albon",
+      "Albon",
+      "A. Albon"
+     ]
+    },
+    {
+     "name": "Alexander Wurz",
+     "entityId": "driver:wurz",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alexander Wurz",
+      "Wurz",
+      "A. Wurz"
+     ]
+    },
+    {
+     "name": "Andrea de Cesaris",
+     "entityId": "driver:cesaris",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Andrea de Cesaris",
+      "de Cesaris",
+      "A. de Cesaris"
+     ]
+    },
+    {
+     "name": "Bruce McLaren",
+     "entityId": "driver:mclaren",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Bruce McLaren",
+      "McLaren",
+      "B. McLaren"
+     ]
+    },
+    {
+     "name": "Carlos Reutemann",
+     "entityId": "driver:reutemann",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Carlos Reutemann",
+      "Reutemann",
+      "C. Reutemann"
+     ]
+    },
+    {
+     "name": "Chris Amon",
+     "entityId": "driver:amon",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Chris Amon",
+      "Amon",
+      "C. Amon"
+     ]
+    },
+    {
+     "name": "Clay Regazzoni",
+     "entityId": "driver:regazzoni",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Clay Regazzoni",
+      "Regazzoni",
+      "C. Regazzoni"
+     ]
+    },
+    {
+     "name": "Dan Gurney",
+     "entityId": "driver:gurney",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Dan Gurney",
+      "Gurney",
+      "D. Gurney"
+     ]
+    },
+    {
+     "name": "Daniil Kvyat",
+     "entityId": "driver:kvyat",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Daniil Kvyat",
+      "Kvyat",
+      "D. Kvyat"
+     ]
+    },
+    {
+     "name": "Denny Hulme",
+     "entityId": "driver:hulme",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Denny Hulme",
+      "Hulme",
+      "D. Hulme"
+     ]
+    },
+    {
+     "name": "Didier Pironi",
+     "entityId": "driver:pironi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Didier Pironi",
+      "Pironi",
+      "D. Pironi"
+     ]
+    },
+    {
+     "name": "Eddie Irvine",
+     "entityId": "driver:irvine",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Eddie Irvine",
+      "Irvine",
+      "E. Irvine"
+     ]
+    },
+    {
+     "name": "Elio de Angelis",
+     "entityId": "driver:angelis",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Elio de Angelis",
+      "de Angelis",
+      "E. de Angelis"
+     ]
+    },
+    {
+     "name": "Esteban Ocon",
+     "entityId": "driver:ocon",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Esteban Ocon",
+      "Ocon",
+      "E. Ocon"
+     ]
+    },
+    {
+     "name": "François Cevert",
+     "entityId": "driver:cevert",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "François Cevert",
+      "Cevert",
+      "F. Cevert"
+     ]
+    },
+    {
+     "name": "Gerhard Berger",
+     "entityId": "driver:berger",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Gerhard Berger",
+      "Berger",
+      "G. Berger"
+     ]
+    },
+    {
+     "name": "Giancarlo Fisichella",
+     "entityId": "driver:fisichella",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Giancarlo Fisichella",
+      "Fisichella",
+      "G. Fisichella"
+     ]
+    },
+    {
+     "name": "Gilles Villeneuve",
+     "entityId": "driver:gilles_villeneuve",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Gilles Villeneuve",
+      "Villeneuve",
+      "G. Villeneuve"
+     ]
+    },
+    {
+     "name": "Heinz-Harald Frentzen",
+     "entityId": "driver:frentzen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Heinz-Harald Frentzen",
+      "Frentzen",
+      "H. Frentzen"
+     ]
+    },
+    {
+     "name": "Isack Hadjar",
+     "entityId": "driver:hadjar",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Isack Hadjar",
+      "Hadjar",
+      "I. Hadjar"
+     ]
+    },
+    {
+     "name": "Jack Brabham",
+     "entityId": "driver:jack_brabham",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jack Brabham",
+      "Brabham",
+      "J. Brabham"
+     ]
+    },
+    {
+     "name": "Jacky Ickx",
+     "entityId": "driver:ickx",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jacky Ickx",
+      "Ickx",
+      "J. Ickx"
+     ]
+    },
+    {
+     "name": "Jacques Laffite",
+     "entityId": "driver:laffite",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jacques Laffite",
+      "Laffite",
+      "J. Laffite"
+     ]
+    },
+    {
+     "name": "Jarno Trulli",
+     "entityId": "driver:trulli",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jarno Trulli",
+      "Trulli",
+      "J. Trulli"
+     ]
+    },
+    {
+     "name": "Jean Alesi",
+     "entityId": "driver:alesi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean Alesi",
+      "Alesi",
+      "J. Alesi"
+     ]
+    },
+    {
+     "name": "Jochen Mass",
+     "entityId": "driver:mass",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jochen Mass",
+      "Mass",
+      "J. Mass"
+     ]
+    },
+    {
+     "name": "Jochen Rindt",
+     "entityId": "driver:rindt",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jochen Rindt",
+      "Rindt",
+      "J. Rindt"
+     ]
+    },
+    {
+     "name": "Jody Scheckter",
+     "entityId": "driver:scheckter",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jody Scheckter",
+      "Scheckter",
+      "J. Scheckter"
+     ]
+    },
+    {
+     "name": "John Surtees",
+     "entityId": "driver:surtees",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "John Surtees",
+      "Surtees",
+      "J. Surtees"
+     ]
+    },
+    {
+     "name": "John Watson",
+     "entityId": "driver:watson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "John Watson",
+      "Watson",
+      "J. Watson"
+     ]
+    },
+    {
+     "name": "Johnny Herbert",
+     "entityId": "driver:herbert",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Johnny Herbert",
+      "Herbert",
+      "J. Herbert"
+     ]
+    },
+    {
+     "name": "Jos Verstappen",
+     "entityId": "driver:verstappen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jos Verstappen",
+      "Verstappen",
+      "J. Verstappen"
+     ]
+    },
+    {
+     "name": "Kamui Kobayashi",
+     "entityId": "driver:kobayashi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Kamui Kobayashi",
+      "Kobayashi",
+      "K. Kobayashi"
+     ]
+    },
+    {
+     "name": "Keke Rosberg",
+     "entityId": "driver:keke_rosberg",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Keke Rosberg",
+      "Rosberg",
+      "K. Rosberg"
+     ]
+    },
+    {
+     "name": "Kevin Magnussen",
+     "entityId": "driver:kevin_magnussen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Kevin Magnussen",
+      "Magnussen",
+      "K. Magnussen"
+     ]
+    },
+    {
+     "name": "Lance Stroll",
+     "entityId": "driver:stroll",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Lance Stroll",
+      "Stroll",
+      "L. Stroll"
+     ]
+    },
+    {
+     "name": "Lorenzo Bandini",
+     "entityId": "driver:bandini",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Lorenzo Bandini",
+      "Bandini",
+      "L. Bandini"
+     ]
+    },
+    {
+     "name": "Martin Brundle",
+     "entityId": "driver:brundle",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Martin Brundle",
+      "Brundle",
+      "M. Brundle"
+     ]
+    },
+    {
+     "name": "Michele Alboreto",
+     "entityId": "driver:alboreto",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Michele Alboreto",
+      "Alboreto",
+      "M. Alboreto"
+     ]
+    },
+    {
+     "name": "Mika Salo",
+     "entityId": "driver:salo",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mika Salo",
+      "Salo",
+      "M. Salo"
+     ]
+    },
+    {
+     "name": "Mike Hailwood",
+     "entityId": "driver:hailwood",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mike Hailwood",
+      "Hailwood",
+      "M. Hailwood"
+     ]
+    },
+    {
+     "name": "Nick Heidfeld",
+     "entityId": "driver:heidfeld",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nick Heidfeld",
+      "Heidfeld",
+      "N. Heidfeld"
+     ]
+    },
+    {
+     "name": "Nico Hülkenberg",
+     "entityId": "driver:hulkenberg",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nico Hülkenberg",
+      "Hülkenberg",
+      "N. Hülkenberg"
+     ]
+    },
+    {
+     "name": "Olivier Panis",
+     "entityId": "driver:panis",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Olivier Panis",
+      "Panis",
+      "O. Panis"
+     ]
+    },
+    {
+     "name": "Pastor Maldonado",
+     "entityId": "driver:maldonado",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Pastor Maldonado",
+      "Maldonado",
+      "P. Maldonado"
+     ]
+    },
+    {
+     "name": "Patrick Depailler",
+     "entityId": "driver:depailler",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Patrick Depailler",
+      "Depailler",
+      "P. Depailler"
+     ]
+    },
+    {
+     "name": "Patrick Tambay",
+     "entityId": "driver:tambay",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Patrick Tambay",
+      "Tambay",
+      "P. Tambay"
+     ]
+    },
+    {
+     "name": "Peter Revson",
+     "entityId": "driver:revson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Peter Revson",
+      "Revson",
+      "P. Revson"
+     ]
+    },
+    {
+     "name": "Phil Hill",
+     "entityId": "driver:phil_hill",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Phil Hill",
+      "Hill",
+      "P. Hill"
+     ]
+    },
+    {
+     "name": "Pierre Gasly",
+     "entityId": "driver:gasly",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Pierre Gasly",
+      "Gasly",
+      "P. Gasly"
+     ]
+    },
+    {
+     "name": "René Arnoux",
+     "entityId": "driver:arnoux",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "René Arnoux",
+      "Arnoux",
+      "R. Arnoux"
+     ]
+    },
+    {
+     "name": "Riccardo Patrese",
+     "entityId": "driver:patrese",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Riccardo Patrese",
+      "Patrese",
+      "R. Patrese"
+     ]
+    },
+    {
+     "name": "Robert Kubica",
+     "entityId": "driver:kubica",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Robert Kubica",
+      "Kubica",
+      "R. Kubica"
+     ]
+    },
+    {
+     "name": "Romain Grosjean",
+     "entityId": "driver:grosjean",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Romain Grosjean",
+      "Grosjean",
+      "R. Grosjean"
+     ]
+    },
+    {
+     "name": "Ronnie Peterson",
+     "entityId": "driver:peterson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Ronnie Peterson",
+      "Peterson",
+      "R. Peterson"
+     ]
+    },
+    {
+     "name": "Stefan Johansson",
+     "entityId": "driver:johansson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Stefan Johansson",
+      "Johansson",
+      "S. Johansson"
+     ]
+    },
+    {
+     "name": "Takuma Sato",
+     "entityId": "driver:sato",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Takuma Sato",
+      "Sato",
+      "T. Sato"
+     ]
+    },
+    {
+     "name": "Thierry Boutsen",
+     "entityId": "driver:boutsen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Thierry Boutsen",
+      "Boutsen",
+      "T. Boutsen"
+     ]
+    },
+    {
+     "name": "Tom Pryce",
+     "entityId": "driver:pryce",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Tom Pryce",
+      "Pryce",
+      "T. Pryce"
+     ]
+    },
+    {
+     "name": "Alain Prost",
+     "entityId": "driver:prost",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Alain Prost",
+      "Prost",
+      "A. Prost"
+     ]
+    },
+    {
+     "name": "Andrea Kimi Antonelli",
+     "entityId": "driver:antonelli",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Andrea Kimi Antonelli",
+      "Antonelli",
+      "A. Antonelli"
+     ]
+    },
+    {
+     "name": "Ayrton Senna",
+     "entityId": "driver:senna",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Ayrton Senna",
+      "Senna",
+      "A. Senna"
+     ]
+    },
+    {
+     "name": "Carlos Sainz",
+     "entityId": "driver:sainz",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Carlos Sainz",
+      "Sainz",
+      "C. Sainz"
+     ]
+    },
+    {
+     "name": "Charles Leclerc",
+     "entityId": "driver:leclerc",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Charles Leclerc",
+      "Leclerc",
+      "C. Leclerc"
+     ]
+    },
+    {
+     "name": "Damon Hill",
+     "entityId": "driver:damon_hill",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Damon Hill",
+      "Hill",
+      "D. Hill"
+     ]
+    },
+    {
+     "name": "Daniel Ricciardo",
+     "entityId": "driver:ricciardo",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Daniel Ricciardo",
+      "Ricciardo",
+      "D. Ricciardo"
+     ]
+    },
+    {
+     "name": "David Coulthard",
+     "entityId": "driver:coulthard",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "David Coulthard",
+      "Coulthard",
+      "D. Coulthard"
+     ]
+    },
+    {
+     "name": "Emerson Fittipaldi",
+     "entityId": "driver:emerson_fittipaldi",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Emerson Fittipaldi",
+      "Fittipaldi",
+      "E. Fittipaldi"
+     ]
+    },
+    {
+     "name": "Felipe Massa",
+     "entityId": "driver:massa",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Felipe Massa",
+      "Massa",
+      "F. Massa"
+     ]
+    },
+    {
+     "name": "Fernando Alonso",
+     "entityId": "driver:alonso",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Fernando Alonso",
+      "Alonso",
+      "F. Alonso"
+     ]
+    },
+    {
+     "name": "George Russell",
+     "entityId": "driver:russell",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "George Russell",
+      "Russell",
+      "G. Russell"
+     ]
+    },
+    {
+     "name": "Graham Hill",
+     "entityId": "driver:hill",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Graham Hill",
+      "Hill",
+      "G. Hill"
+     ]
+    },
+    {
+     "name": "Jackie Stewart",
+     "entityId": "driver:stewart",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jackie Stewart",
+      "Stewart",
+      "J. Stewart"
+     ]
+    },
+    {
+     "name": "Jacques Villeneuve",
+     "entityId": "driver:villeneuve",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jacques Villeneuve",
+      "Villeneuve",
+      "J. Villeneuve"
+     ]
+    },
+    {
+     "name": "James Hunt",
+     "entityId": "driver:hunt",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "James Hunt",
+      "Hunt",
+      "J. Hunt"
+     ]
+    },
+    {
+     "name": "Jenson Button",
+     "entityId": "driver:button",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jenson Button",
+      "Button",
+      "J. Button"
+     ]
+    },
+    {
+     "name": "Jim Clark",
+     "entityId": "driver:clark",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jim Clark",
+      "Clark",
+      "J. Clark"
+     ]
+    },
+    {
+     "name": "Juan Pablo Montoya",
+     "entityId": "driver:montoya",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Juan Pablo Montoya",
+      "Pablo Montoya",
+      "J. Pablo Montoya"
+     ]
+    },
+    {
+     "name": "Kimi Räikkönen",
+     "entityId": "driver:raikkonen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Kimi Räikkönen",
+      "Räikkönen",
+      "K. Räikkönen"
+     ]
+    },
+    {
+     "name": "Lando Norris",
+     "entityId": "driver:norris",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lando Norris",
+      "Norris",
+      "L. Norris"
+     ]
+    },
+    {
+     "name": "Lewis Hamilton",
+     "entityId": "driver:hamilton",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lewis Hamilton",
+      "Hamilton",
+      "L. Hamilton"
+     ]
+    },
+    {
+     "name": "Mario Andretti",
+     "entityId": "driver:mario_andretti",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Mario Andretti",
+      "Andretti",
+      "M. Andretti"
+     ]
+    },
+    {
+     "name": "Mark Webber",
+     "entityId": "driver:webber",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Mark Webber",
+      "Webber",
+      "M. Webber"
+     ]
+    },
+    {
+     "name": "Max Verstappen",
+     "entityId": "driver:max_verstappen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Max Verstappen",
+      "Verstappen",
+      "M. Verstappen"
+     ]
+    },
+    {
+     "name": "Michael Schumacher",
+     "entityId": "driver:michael_schumacher",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Michael Schumacher",
+      "Schumacher",
+      "M. Schumacher"
+     ]
+    },
+    {
+     "name": "Mika Häkkinen",
+     "entityId": "driver:hakkinen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Mika Häkkinen",
+      "Häkkinen",
+      "M. Häkkinen"
+     ]
+    },
+    {
+     "name": "Nelson Piquet",
+     "entityId": "driver:piquet",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nelson Piquet",
+      "Piquet",
+      "N. Piquet"
+     ]
+    },
+    {
+     "name": "Nico Rosberg",
+     "entityId": "driver:rosberg",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nico Rosberg",
+      "Rosberg",
+      "N. Rosberg"
+     ]
+    },
+    {
+     "name": "Nigel Mansell",
+     "entityId": "driver:mansell",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nigel Mansell",
+      "Mansell",
+      "N. Mansell"
+     ]
+    },
+    {
+     "name": "Niki Lauda",
+     "entityId": "driver:lauda",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Niki Lauda",
+      "Lauda",
+      "N. Lauda"
+     ]
+    },
+    {
+     "name": "Oscar Piastri",
+     "entityId": "driver:piastri",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Oscar Piastri",
+      "Piastri",
+      "O. Piastri"
+     ]
+    },
+    {
+     "name": "Ralf Schumacher",
+     "entityId": "driver:ralf_schumacher",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Ralf Schumacher",
+      "Schumacher",
+      "R. Schumacher"
+     ]
+    },
+    {
+     "name": "Rubens Barrichello",
+     "entityId": "driver:barrichello",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Rubens Barrichello",
+      "Barrichello",
+      "R. Barrichello"
+     ]
+    },
+    {
+     "name": "Sebastian Vettel",
+     "entityId": "driver:vettel",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Sebastian Vettel",
+      "Vettel",
+      "S. Vettel"
+     ]
+    },
+    {
+     "name": "Sergio Pérez",
+     "entityId": "driver:perez",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Sergio Pérez",
+      "Pérez",
+      "S. Pérez"
+     ]
+    },
+    {
+     "name": "Valtteri Bottas",
+     "entityId": "driver:bottas",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Valtteri Bottas",
+      "Bottas",
+      "V. Bottas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podium_at:albert_park",
+   "family": "podium_at_circuit",
+   "text": "Name a driver who finished on the podium at Albert Park Grand Prix Circuit",
+   "answerType": "driver",
+   "answerCount": 31,
+   "tierCounts": {
+    "5": 3,
+    "4": 5,
+    "3": 11,
+    "2": 8,
+    "1": 4
+   },
+   "flags": [],
+   "answers": [
+    {
+     "name": "Kevin Magnussen",
+     "entityId": "driver:kevin_magnussen",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Kevin Magnussen",
+      "Magnussen",
+      "K. Magnussen"
+     ]
+    },
+    {
+     "name": "Nick Heidfeld",
+     "entityId": "driver:heidfeld",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Nick Heidfeld",
+      "Heidfeld",
+      "N. Heidfeld"
+     ]
+    },
+    {
+     "name": "Vitaly Petrov",
+     "entityId": "driver:petrov",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Vitaly Petrov",
+      "Petrov",
+      "V. Petrov"
+     ]
+    },
+    {
+     "name": "Eddie Irvine",
+     "entityId": "driver:irvine",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Eddie Irvine",
+      "Irvine",
+      "E. Irvine"
+     ]
+    },
+    {
+     "name": "Giancarlo Fisichella",
+     "entityId": "driver:fisichella",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Giancarlo Fisichella",
+      "Fisichella",
+      "G. Fisichella"
+     ]
+    },
+    {
+     "name": "Heinz-Harald Frentzen",
+     "entityId": "driver:frentzen",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Heinz-Harald Frentzen",
+      "Frentzen",
+      "H. Frentzen"
+     ]
+    },
+    {
+     "name": "Jarno Trulli",
+     "entityId": "driver:trulli",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jarno Trulli",
+      "Trulli",
+      "J. Trulli"
+     ]
+    },
+    {
+     "name": "Robert Kubica",
+     "entityId": "driver:kubica",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Robert Kubica",
+      "Kubica",
+      "R. Kubica"
+     ]
+    },
+    {
+     "name": "Carlos Sainz",
+     "entityId": "driver:sainz",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Carlos Sainz",
+      "Sainz",
+      "C. Sainz"
+     ]
+    },
+    {
+     "name": "Damon Hill",
+     "entityId": "driver:damon_hill",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Damon Hill",
+      "Hill",
+      "D. Hill"
+     ]
+    },
+    {
+     "name": "David Coulthard",
+     "entityId": "driver:coulthard",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "David Coulthard",
+      "Coulthard",
+      "D. Coulthard"
+     ]
+    },
+    {
+     "name": "Felipe Massa",
+     "entityId": "driver:massa",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Felipe Massa",
+      "Massa",
+      "F. Massa"
+     ]
+    },
+    {
+     "name": "George Russell",
+     "entityId": "driver:russell",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "George Russell",
+      "Russell",
+      "G. Russell"
+     ]
+    },
+    {
+     "name": "Jacques Villeneuve",
+     "entityId": "driver:villeneuve",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jacques Villeneuve",
+      "Villeneuve",
+      "J. Villeneuve"
+     ]
+    },
+    {
+     "name": "Juan Pablo Montoya",
+     "entityId": "driver:montoya",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Juan Pablo Montoya",
+      "Pablo Montoya",
+      "J. Pablo Montoya"
+     ]
+    },
+    {
+     "name": "Mika Häkkinen",
+     "entityId": "driver:hakkinen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mika Häkkinen",
+      "Häkkinen",
+      "M. Häkkinen"
+     ]
+    },
+    {
+     "name": "Ralf Schumacher",
+     "entityId": "driver:ralf_schumacher",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ralf Schumacher",
+      "Schumacher",
+      "R. Schumacher"
+     ]
+    },
+    {
+     "name": "Rubens Barrichello",
+     "entityId": "driver:barrichello",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Rubens Barrichello",
+      "Barrichello",
+      "R. Barrichello"
+     ]
+    },
+    {
+     "name": "Sergio Pérez",
+     "entityId": "driver:perez",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Sergio Pérez",
+      "Pérez",
+      "S. Pérez"
+     ]
+    },
+    {
+     "name": "Andrea Kimi Antonelli",
+     "entityId": "driver:antonelli",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Andrea Kimi Antonelli",
+      "Antonelli",
+      "A. Antonelli"
+     ]
+    },
+    {
+     "name": "Charles Leclerc",
+     "entityId": "driver:leclerc",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Charles Leclerc",
+      "Leclerc",
+      "C. Leclerc"
+     ]
+    },
+    {
+     "name": "Jenson Button",
+     "entityId": "driver:button",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jenson Button",
+      "Button",
+      "J. Button"
+     ]
+    },
+    {
+     "name": "Kimi Räikkönen",
+     "entityId": "driver:raikkonen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Kimi Räikkönen",
+      "Räikkönen",
+      "K. Räikkönen"
+     ]
+    },
+    {
+     "name": "Lando Norris",
+     "entityId": "driver:norris",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Lando Norris",
+      "Norris",
+      "L. Norris"
+     ]
+    },
+    {
+     "name": "Nico Rosberg",
+     "entityId": "driver:rosberg",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nico Rosberg",
+      "Rosberg",
+      "N. Rosberg"
+     ]
+    },
+    {
+     "name": "Sebastian Vettel",
+     "entityId": "driver:vettel",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Sebastian Vettel",
+      "Vettel",
+      "S. Vettel"
+     ]
+    },
+    {
+     "name": "Valtteri Bottas",
+     "entityId": "driver:bottas",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Valtteri Bottas",
+      "Bottas",
+      "V. Bottas"
+     ]
+    },
+    {
+     "name": "Fernando Alonso",
+     "entityId": "driver:alonso",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Fernando Alonso",
+      "Alonso",
+      "F. Alonso"
+     ]
+    },
+    {
+     "name": "Lewis Hamilton",
+     "entityId": "driver:hamilton",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lewis Hamilton",
+      "Hamilton",
+      "L. Hamilton"
+     ]
+    },
+    {
+     "name": "Max Verstappen",
+     "entityId": "driver:max_verstappen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Max Verstappen",
+      "Verstappen",
+      "M. Verstappen"
+     ]
+    },
+    {
+     "name": "Michael Schumacher",
+     "entityId": "driver:michael_schumacher",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Michael Schumacher",
+      "Schumacher",
+      "M. Schumacher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "started_gp:french_grand_prix",
+   "family": "started_gp",
+   "text": "Name a driver who started the French Grand Prix",
+   "answerType": "driver",
+   "answerCount": 373,
+   "tierCounts": {
+    "5": 37,
+    "4": 56,
+    "3": 131,
+    "2": 93,
+    "1": 56
+   },
+   "flags": [],
+   "answers": [
+    {
+     "name": "Aldo Gordini",
+     "entityId": "driver:gordini",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Aldo Gordini",
+      "Gordini",
+      "A. Gordini"
+     ]
+    },
+    {
+     "name": "Azdrubal Fontes",
+     "entityId": "driver:fontes",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Azdrubal Fontes",
+      "Fontes",
+      "A. Fontes"
+     ]
+    },
+    {
+     "name": "Bernard Collomb",
+     "entityId": "driver:collomb",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Bernard Collomb",
+      "Collomb",
+      "B. Collomb"
+     ]
+    },
+    {
+     "name": "Brian Naylor",
+     "entityId": "driver:naylor",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Brian Naylor",
+      "Naylor",
+      "B. Naylor"
+     ]
+    },
+    {
+     "name": "Bruce Halford",
+     "entityId": "driver:halford",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Bruce Halford",
+      "Halford",
+      "B. Halford"
+     ]
+    },
+    {
+     "name": "Carlo Abate",
+     "entityId": "driver:abate",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Carlo Abate",
+      "Abate",
+      "C. Abate"
+     ]
+    },
+    {
+     "name": "Charles Pozzi",
+     "entityId": "driver:pozzi",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Charles Pozzi",
+      "Pozzi",
+      "C. Pozzi"
+     ]
+    },
+    {
+     "name": "Chuck Daigh",
+     "entityId": "driver:daigh",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Chuck Daigh",
+      "Daigh",
+      "C. Daigh"
+     ]
+    },
+    {
+     "name": "Colin Davis",
+     "entityId": "driver:davis",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Colin Davis",
+      "Davis",
+      "C. Davis"
+     ]
+    },
+    {
+     "name": "David Hampshire",
+     "entityId": "driver:hampshire",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "David Hampshire",
+      "Hampshire",
+      "D. Hampshire"
+     ]
+    },
+    {
+     "name": "David Piper",
+     "entityId": "driver:piper",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "David Piper",
+      "Piper",
+      "D. Piper"
+     ]
+    },
+    {
+     "name": "Franco Comotti",
+     "entityId": "driver:comotti",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Franco Comotti",
+      "Comotti",
+      "F. Comotti"
+     ]
+    },
+    {
+     "name": "Franco Rol",
+     "entityId": "driver:rol",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Franco Rol",
+      "Rol",
+      "F. Rol"
+     ]
+    },
+    {
+     "name": "François Mazet",
+     "entityId": "driver:mazet",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "François Mazet",
+      "Mazet",
+      "F. Mazet"
+     ]
+    },
+    {
+     "name": "Fritz d'Orey",
+     "entityId": "driver:orey",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Fritz d'Orey",
+      "d'Orey",
+      "F. d'Orey"
+     ]
+    },
+    {
+     "name": "Geoff Lees",
+     "entityId": "driver:lees",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Geoff Lees",
+      "Lees",
+      "G. Lees"
+     ]
+    },
+    {
+     "name": "George Eaton",
+     "entityId": "driver:eaton",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "George Eaton",
+      "Eaton",
+      "G. Eaton"
+     ]
+    },
+    {
+     "name": "Georges Berger",
+     "entityId": "driver:georges_berger",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Georges Berger",
+      "Berger",
+      "G. Berger"
+     ]
+    },
+    {
+     "name": "Gerino Gerini",
+     "entityId": "driver:gerini",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Gerino Gerini",
+      "Gerini",
+      "G. Gerini"
+     ]
+    },
+    {
+     "name": "Gino Munaron",
+     "entityId": "driver:munaron",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Gino Munaron",
+      "Munaron",
+      "G. Munaron"
+     ]
+    },
+    {
+     "name": "Giorgio Scarlatti",
+     "entityId": "driver:scarlatti",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Giorgio Scarlatti",
+      "Scarlatti",
+      "G. Scarlatti"
+     ]
+    },
+    {
+     "name": "Guy Mairesse",
+     "entityId": "driver:guy_mairesse",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Guy Mairesse",
+      "Mairesse",
+      "G. Mairesse"
+     ]
+    },
+    {
+     "name": "Henry Taylor",
+     "entityId": "driver:henry_taylor",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Henry Taylor",
+      "Taylor",
+      "H. Taylor"
+     ]
+    },
+    {
+     "name": "Herbert MacKay-Fraser",
+     "entityId": "driver:mackay-fraser",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Herbert MacKay-Fraser",
+      "MacKay-Fraser",
+      "H. MacKay-Fraser"
+     ]
+    },
+    {
+     "name": "Horace Gould",
+     "entityId": "driver:gould",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Horace Gould",
+      "Gould",
+      "H. Gould"
+     ]
+    },
+    {
+     "name": "Ian Burgess",
+     "entityId": "driver:burgess",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Ian Burgess",
+      "Burgess",
+      "I. Burgess"
+     ]
+    },
+    {
+     "name": "Jacques Pollet",
+     "entityId": "driver:pollet",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Jacques Pollet",
+      "Pollet",
+      "J. Pollet"
+     ]
+    },
+    {
+     "name": "Max Jean",
+     "entityId": "driver:jean",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Max Jean",
+      "Jean",
+      "M. Jean"
+     ]
+    },
+    {
+     "name": "Michael May",
+     "entityId": "driver:may",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Michael May",
+      "May",
+      "M. May"
+     ]
+    },
+    {
+     "name": "Mike MacDowel",
+     "entityId": "driver:macdowel",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Mike MacDowel",
+      "MacDowel",
+      "M. MacDowel"
+     ]
+    },
+    {
+     "name": "Nasif Estéfano",
+     "entityId": "driver:estefano",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Nasif Estéfano",
+      "Estéfano",
+      "N. Estéfano"
+     ]
+    },
+    {
+     "name": "Peter Hirt",
+     "entityId": "driver:hirt",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Peter Hirt",
+      "Hirt",
+      "P. Hirt"
+     ]
+    },
+    {
+     "name": "Piero Carini",
+     "entityId": "driver:carini",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Piero Carini",
+      "Carini",
+      "P. Carini"
+     ]
+    },
+    {
+     "name": "Sergio Mantovani",
+     "entityId": "driver:mantovani",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Sergio Mantovani",
+      "Mantovani",
+      "S. Mantovani"
+     ]
+    },
+    {
+     "name": "Tony Marsh",
+     "entityId": "driver:marsh",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Tony Marsh",
+      "Marsh",
+      "T. Marsh"
+     ]
+    },
+    {
+     "name": "Tony Settember",
+     "entityId": "driver:settember",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Tony Settember",
+      "Settember",
+      "T. Settember"
+     ]
+    },
+    {
+     "name": "Trevor Taylor",
+     "entityId": "driver:trevor_taylor",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Trevor Taylor",
+      "Taylor",
+      "T. Taylor"
+     ]
+    },
+    {
+     "name": "Alex Soler-Roig",
+     "entityId": "driver:roig",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Alex Soler-Roig",
+      "Soler-Roig",
+      "A. Soler-Roig"
+     ]
+    },
+    {
+     "name": "Allen Berg",
+     "entityId": "driver:berg",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Allen Berg",
+      "Berg",
+      "A. Berg"
+     ]
+    },
+    {
+     "name": "Andrea Chiesa",
+     "entityId": "driver:chiesa",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Andrea Chiesa",
+      "Chiesa",
+      "A. Chiesa"
+     ]
+    },
+    {
+     "name": "André Pilette",
+     "entityId": "driver:andre_pilette",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "André Pilette",
+      "Pilette",
+      "A. Pilette"
+     ]
+    },
+    {
+     "name": "André Simon",
+     "entityId": "driver:simon",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "André Simon",
+      "Simon",
+      "A. Simon"
+     ]
+    },
+    {
+     "name": "Bob Evans",
+     "entityId": "driver:evans",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Bob Evans",
+      "Evans",
+      "B. Evans"
+     ]
+    },
+    {
+     "name": "Bob Gerard",
+     "entityId": "driver:gerard",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Bob Gerard",
+      "Gerard",
+      "B. Gerard"
+     ]
+    },
+    {
+     "name": "Brett Lunger",
+     "entityId": "driver:lunger",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Brett Lunger",
+      "Lunger",
+      "B. Lunger"
+     ]
+    },
+    {
+     "name": "Brian Henton",
+     "entityId": "driver:henton",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Brian Henton",
+      "Henton",
+      "B. Henton"
+     ]
+    },
+    {
+     "name": "Carel Godin de Beaufort",
+     "entityId": "driver:beaufort",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Carel Godin de Beaufort",
+      "de Beaufort",
+      "C. de Beaufort"
+     ]
+    },
+    {
+     "name": "Chico Serra",
+     "entityId": "driver:serra",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Chico Serra",
+      "Serra",
+      "C. Serra"
+     ]
+    },
+    {
+     "name": "Chris Irwin",
+     "entityId": "driver:irwin",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Chris Irwin",
+      "Irwin",
+      "C. Irwin"
+     ]
+    },
+    {
+     "name": "Consalvo Sanesi",
+     "entityId": "driver:sanesi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Consalvo Sanesi",
+      "Sanesi",
+      "C. Sanesi"
+     ]
+    },
+    {
+     "name": "Corrado Fabi",
+     "entityId": "driver:corrado_fabi",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Corrado Fabi",
+      "Fabi",
+      "C. Fabi"
+     ]
+    },
+    {
+     "name": "David Walker",
+     "entityId": "driver:walker",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "David Walker",
+      "Walker",
+      "D. Walker"
+     ]
+    },
+    {
+     "name": "Esteban Tuero",
+     "entityId": "driver:tuero",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Esteban Tuero",
+      "Tuero",
+      "E. Tuero"
+     ]
+    },
+    {
+     "name": "Eugène Chaboud",
+     "entityId": "driver:chaboud",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Eugène Chaboud",
+      "Chaboud",
+      "E. Chaboud"
+     ]
+    },
+    {
+     "name": "Fabrizio Barbazza",
+     "entityId": "driver:barbazza",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Fabrizio Barbazza",
+      "Barbazza",
+      "F. Barbazza"
+     ]
+    },
+    {
+     "name": "François Migault",
+     "entityId": "driver:migault",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "François Migault",
+      "Migault",
+      "F. Migault"
+     ]
+    },
+    {
+     "name": "Gijs van Lennep",
+     "entityId": "driver:lennep",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Gijs van Lennep",
+      "van Lennep",
+      "G. van Lennep"
+     ]
+    },
+    {
+     "name": "Harald Ertl",
+     "entityId": "driver:ertl",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Harald Ertl",
+      "Ertl",
+      "H. Ertl"
+     ]
+    },
+    {
+     "name": "Hector Rebaque",
+     "entityId": "driver:rebaque",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Hector Rebaque",
+      "Rebaque",
+      "H. Rebaque"
+     ]
+    },
+    {
+     "name": "Howden Ganley",
+     "entityId": "driver:ganley",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Howden Ganley",
+      "Ganley",
+      "H. Ganley"
+     ]
+    },
+    {
+     "name": "Huub Rothengatter",
+     "entityId": "driver:rothengatter",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Huub Rothengatter",
+      "Rothengatter",
+      "H. Rothengatter"
+     ]
+    },
+    {
+     "name": "Ignazio Giunti",
+     "entityId": "driver:giunti",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Ignazio Giunti",
+      "Giunti",
+      "I. Giunti"
+     ]
+    },
+    {
+     "name": "Jackie Lewis",
+     "entityId": "driver:lewis",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jackie Lewis",
+      "Lewis",
+      "J. Lewis"
+     ]
+    },
+    {
+     "name": "Jean-Christophe Boullion",
+     "entityId": "driver:boullion",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jean-Christophe Boullion",
+      "Boullion",
+      "J. Boullion"
+     ]
+    },
+    {
+     "name": "Jean-Marc Gounon",
+     "entityId": "driver:gounon",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Jean-Marc Gounon",
+      "Gounon",
+      "J. Gounon"
+     ]
+    },
+    {
+     "name": "John Miles",
+     "entityId": "driver:miles",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "John Miles",
+      "Miles",
+      "J. Miles"
+     ]
+    },
+    {
+     "name": "John Taylor",
+     "entityId": "driver:taylor",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "John Taylor",
+      "Taylor",
+      "J. Taylor"
+     ]
+    },
+    {
+     "name": "Johnny Claes",
+     "entityId": "driver:claes",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Johnny Claes",
+      "Claes",
+      "J. Claes"
+     ]
+    },
+    {
+     "name": "Juan Manuel Bordeu",
+     "entityId": "driver:bordeu",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Juan Manuel Bordeu",
+      "Bordeu",
+      "J. Bordeu"
+     ]
+    },
+    {
+     "name": "Ken Wharton",
+     "entityId": "driver:wharton",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Ken Wharton",
+      "Wharton",
+      "K. Wharton"
+     ]
+    },
+    {
+     "name": "Luis Pérez-Sala",
+     "entityId": "driver:sala",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Luis Pérez-Sala",
+      "Pérez-Sala",
+      "L. Pérez-Sala"
+     ]
+    },
+    {
+     "name": "Michel Leclère",
+     "entityId": "driver:leclere",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Michel Leclère",
+      "Leclère",
+      "M. Leclère"
+     ]
+    },
+    {
+     "name": "Nanni Galli",
+     "entityId": "driver:galli",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Nanni Galli",
+      "Galli",
+      "N. Galli"
+     ]
+    },
+    {
+     "name": "Norberto Fontana",
+     "entityId": "driver:fontana",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Norberto Fontana",
+      "Fontana",
+      "N. Fontana"
+     ]
+    },
+    {
+     "name": "Olivier Grouillard",
+     "entityId": "driver:grouillard",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Olivier Grouillard",
+      "Grouillard",
+      "O. Grouillard"
+     ]
+    },
+    {
+     "name": "Oscar Larrauri",
+     "entityId": "driver:larrauri",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Oscar Larrauri",
+      "Larrauri",
+      "O. Larrauri"
+     ]
+    },
+    {
+     "name": "Paco Godia",
+     "entityId": "driver:godia",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Paco Godia",
+      "Godia",
+      "P. Godia"
+     ]
+    },
+    {
+     "name": "Pascal Fabre",
+     "entityId": "driver:fabre",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Pascal Fabre",
+      "Fabre",
+      "P. Fabre"
+     ]
+    },
+    {
+     "name": "Patrick Nève",
+     "entityId": "driver:neve",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Patrick Nève",
+      "Nève",
+      "P. Nève"
+     ]
+    },
+    {
+     "name": "Philippe Étancelin",
+     "entityId": "driver:etancelin",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Philippe Étancelin",
+      "Étancelin",
+      "P. Étancelin"
+     ]
+    },
+    {
+     "name": "Raul Boesel",
+     "entityId": "driver:boesel",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Raul Boesel",
+      "Boesel",
+      "R. Boesel"
+     ]
+    },
+    {
+     "name": "Raymond Sommer",
+     "entityId": "driver:sommer",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Raymond Sommer",
+      "Sommer",
+      "R. Sommer"
+     ]
+    },
+    {
+     "name": "Ricardo Zunino",
+     "entityId": "driver:zunino",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Ricardo Zunino",
+      "Zunino",
+      "R. Zunino"
+     ]
+    },
+    {
+     "name": "Roberto Mieres",
+     "entityId": "driver:mieres",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Roberto Mieres",
+      "Mieres",
+      "R. Mieres"
+     ]
+    },
+    {
+     "name": "Rupert Keegan",
+     "entityId": "driver:keegan",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Rupert Keegan",
+      "Keegan",
+      "R. Keegan"
+     ]
+    },
+    {
+     "name": "Silvio Moser",
+     "entityId": "driver:moser",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Silvio Moser",
+      "Moser",
+      "S. Moser"
+     ]
+    },
+    {
+     "name": "Tony Brise",
+     "entityId": "driver:brise",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Tony Brise",
+      "Brise",
+      "T. Brise"
+     ]
+    },
+    {
+     "name": "Tony Brooks",
+     "entityId": "driver:brooks",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Tony Brooks",
+      "Brooks",
+      "T. Brooks"
+     ]
+    },
+    {
+     "name": "Toulo de Graffenried",
+     "entityId": "driver:graffenried",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Toulo de Graffenried",
+      "de Graffenried",
+      "T. de Graffenried"
+     ]
+    },
+    {
+     "name": "Wolfgang Seidel",
+     "entityId": "driver:seidel",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Wolfgang Seidel",
+      "Seidel",
+      "W. Seidel"
+     ]
+    },
+    {
+     "name": "Yannick Dalmas",
+     "entityId": "driver:dalmas",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Yannick Dalmas",
+      "Dalmas",
+      "Y. Dalmas"
+     ]
+    },
+    {
+     "name": "Yves Cabantous",
+     "entityId": "driver:cabantous",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Yves Cabantous",
+      "Cabantous",
+      "Y. Cabantous"
+     ]
+    },
+    {
+     "name": "Élie Bayol",
+     "entityId": "driver:bayol",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Élie Bayol",
+      "Bayol",
+      "É. Bayol"
+     ]
+    },
+    {
+     "name": "Adrian Sutil",
+     "entityId": "driver:sutil",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Adrian Sutil",
+      "Sutil",
+      "A. Sutil"
+     ]
+    },
+    {
+     "name": "Adrián Campos",
+     "entityId": "driver:campos",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Adrián Campos",
+      "Campos",
+      "A. Campos"
+     ]
+    },
+    {
+     "name": "Alessandro Zanardi",
+     "entityId": "driver:zanardi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Alessandro Zanardi",
+      "Zanardi",
+      "A. Zanardi"
+     ]
+    },
+    {
+     "name": "Alex Caffi",
+     "entityId": "driver:caffi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Alex Caffi",
+      "Caffi",
+      "A. Caffi"
+     ]
+    },
+    {
+     "name": "Alex Yoong",
+     "entityId": "driver:yoong",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Alex Yoong",
+      "Yoong",
+      "A. Yoong"
+     ]
+    },
+    {
+     "name": "Allan McNish",
+     "entityId": "driver:mcnish",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Allan McNish",
+      "McNish",
+      "A. McNish"
+     ]
+    },
+    {
+     "name": "Andrea Montermini",
+     "entityId": "driver:montermini",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Andrea Montermini",
+      "Montermini",
+      "A. Montermini"
+     ]
+    },
+    {
+     "name": "Andrea de Adamich",
+     "entityId": "driver:adamich",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Andrea de Adamich",
+      "de Adamich",
+      "A. de Adamich"
+     ]
+    },
+    {
+     "name": "Anthony Davidson",
+     "entityId": "driver:davidson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Anthony Davidson",
+      "Davidson",
+      "A. Davidson"
+     ]
+    },
+    {
+     "name": "Antonio Giovinazzi",
+     "entityId": "driver:giovinazzi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Antonio Giovinazzi",
+      "Giovinazzi",
+      "A. Giovinazzi"
+     ]
+    },
+    {
+     "name": "Antônio Pizzonia",
+     "entityId": "driver:pizzonia",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Antônio Pizzonia",
+      "Pizzonia",
+      "A. Pizzonia"
+     ]
+    },
+    {
+     "name": "Arturo Merzario",
+     "entityId": "driver:merzario",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Arturo Merzario",
+      "Merzario",
+      "A. Merzario"
+     ]
+    },
+    {
+     "name": "Bernd Schneider",
+     "entityId": "driver:schneider",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Bernd Schneider",
+      "Schneider",
+      "B. Schneider"
+     ]
+    },
+    {
+     "name": "Bertrand Gachot",
+     "entityId": "driver:gachot",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Bertrand Gachot",
+      "Gachot",
+      "B. Gachot"
+     ]
+    },
+    {
+     "name": "Bob Anderson",
+     "entityId": "driver:anderson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Bob Anderson",
+      "Anderson",
+      "B. Anderson"
+     ]
+    },
+    {
+     "name": "Brendon Hartley",
+     "entityId": "driver:brendon_hartley",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Brendon Hartley",
+      "Hartley",
+      "B. Hartley"
+     ]
+    },
+    {
+     "name": "Brian Redman",
+     "entityId": "driver:redman",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Brian Redman",
+      "Redman",
+      "B. Redman"
+     ]
+    },
+    {
+     "name": "Bruno Giacomelli",
+     "entityId": "driver:giacomelli",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Bruno Giacomelli",
+      "Giacomelli",
+      "B. Giacomelli"
+     ]
+    },
+    {
+     "name": "Carlos Menditeguy",
+     "entityId": "driver:menditeguy",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Carlos Menditeguy",
+      "Menditeguy",
+      "C. Menditeguy"
+     ]
+    },
+    {
+     "name": "Carroll Shelby",
+     "entityId": "driver:shelby",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Carroll Shelby",
+      "Shelby",
+      "C. Shelby"
+     ]
+    },
+    {
+     "name": "Cesare Perdisa",
+     "entityId": "driver:perdisa",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Cesare Perdisa",
+      "Perdisa",
+      "C. Perdisa"
+     ]
+    },
+    {
+     "name": "Christian Danner",
+     "entityId": "driver:danner",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Christian Danner",
+      "Danner",
+      "C. Danner"
+     ]
+    },
+    {
+     "name": "Christian Fittipaldi",
+     "entityId": "driver:fittipaldi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Christian Fittipaldi",
+      "Fittipaldi",
+      "C. Fittipaldi"
+     ]
+    },
+    {
+     "name": "Christian Klien",
+     "entityId": "driver:klien",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Christian Klien",
+      "Klien",
+      "C. Klien"
+     ]
+    },
+    {
+     "name": "Christijan Albers",
+     "entityId": "driver:albers",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Christijan Albers",
+      "Albers",
+      "C. Albers"
+     ]
+    },
+    {
+     "name": "Cliff Allison",
+     "entityId": "driver:allison",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Cliff Allison",
+      "Allison",
+      "C. Allison"
+     ]
+    },
+    {
+     "name": "Colin Chapman",
+     "entityId": "driver:chapman",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Colin Chapman",
+      "Chapman",
+      "C. Chapman"
+     ]
+    },
+    {
+     "name": "Cristiano da Matta",
+     "entityId": "driver:matta",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Cristiano da Matta",
+      "da Matta",
+      "C. da Matta"
+     ]
+    },
+    {
+     "name": "Danny Sullivan",
+     "entityId": "driver:sullivan",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Danny Sullivan",
+      "Sullivan",
+      "D. Sullivan"
+     ]
+    },
+    {
+     "name": "David Brabham",
+     "entityId": "driver:brabham",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "David Brabham",
+      "Brabham",
+      "D. Brabham"
+     ]
+    },
+    {
+     "name": "David Purley",
+     "entityId": "driver:purley",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "David Purley",
+      "Purley",
+      "D. Purley"
+     ]
+    },
+    {
+     "name": "Derek Daly",
+     "entityId": "driver:daly",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Derek Daly",
+      "Daly",
+      "D. Daly"
+     ]
+    },
+    {
+     "name": "Eliseo Salazar",
+     "entityId": "driver:salazar",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Eliseo Salazar",
+      "Salazar",
+      "E. Salazar"
+     ]
+    },
+    {
+     "name": "Emanuele Pirro",
+     "entityId": "driver:pirro",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Emanuele Pirro",
+      "Pirro",
+      "E. Pirro"
+     ]
+    },
+    {
+     "name": "Enrique Bernoldi",
+     "entityId": "driver:bernoldi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Enrique Bernoldi",
+      "Bernoldi",
+      "E. Bernoldi"
+     ]
+    },
+    {
+     "name": "Felice Bonetto",
+     "entityId": "driver:bonetto",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Felice Bonetto",
+      "Bonetto",
+      "F. Bonetto"
+     ]
+    },
+    {
+     "name": "Franck Montagny",
+     "entityId": "driver:montagny",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Franck Montagny",
+      "Montagny",
+      "F. Montagny"
+     ]
+    },
+    {
+     "name": "Gabriele Tarquini",
+     "entityId": "driver:tarquini",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gabriele Tarquini",
+      "Tarquini",
+      "G. Tarquini"
+     ]
+    },
+    {
+     "name": "Gastón Mazzacane",
+     "entityId": "driver:mazzacane",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gastón Mazzacane",
+      "Mazzacane",
+      "G. Mazzacane"
+     ]
+    },
+    {
+     "name": "George Follmer",
+     "entityId": "driver:follmer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "George Follmer",
+      "Follmer",
+      "G. Follmer"
+     ]
+    },
+    {
+     "name": "Gianmaria Bruni",
+     "entityId": "driver:bruni",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Gianmaria Bruni",
+      "Bruni",
+      "G. Bruni"
+     ]
+    },
+    {
+     "name": "Giorgio Pantano",
+     "entityId": "driver:pantano",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Giorgio Pantano",
+      "Pantano",
+      "G. Pantano"
+     ]
+    },
+    {
+     "name": "Guanyu Zhou",
+     "entityId": "driver:zhou",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Guanyu Zhou",
+      "Zhou",
+      "G. Zhou"
+     ]
+    },
+    {
+     "name": "Guy Edwards",
+     "entityId": "driver:edwards",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Guy Edwards",
+      "Edwards",
+      "G. Edwards"
+     ]
+    },
+    {
+     "name": "Guy Ligier",
+     "entityId": "driver:ligier",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Guy Ligier",
+      "Ligier",
+      "G. Ligier"
+     ]
+    },
+    {
+     "name": "Harry Schell",
+     "entityId": "driver:schell",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Harry Schell",
+      "Schell",
+      "H. Schell"
+     ]
+    },
+    {
+     "name": "Helmut Marko",
+     "entityId": "driver:marko",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Helmut Marko",
+      "Marko",
+      "H. Marko"
+     ]
+    },
+    {
+     "name": "Hernando da Silva Ramos",
+     "entityId": "driver:ramos",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Hernando da Silva Ramos",
+      "da Silva Ramos",
+      "H. da Silva Ramos"
+     ]
+    },
+    {
+     "name": "Ian Scheckter",
+     "entityId": "driver:ian_scheckter",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ian Scheckter",
+      "Scheckter",
+      "I. Scheckter"
+     ]
+    },
+    {
+     "name": "Jan Lammers",
+     "entityId": "driver:lammers",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jan Lammers",
+      "Lammers",
+      "J. Lammers"
+     ]
+    },
+    {
+     "name": "Jan Magnussen",
+     "entityId": "driver:magnussen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jan Magnussen",
+      "Magnussen",
+      "J. Magnussen"
+     ]
+    },
+    {
+     "name": "Jim Hall",
+     "entityId": "driver:hall",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jim Hall",
+      "Hall",
+      "J. Hall"
+     ]
+    },
+    {
+     "name": "Jo Schlesser",
+     "entityId": "driver:jo_schlesser",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jo Schlesser",
+      "Schlesser",
+      "J. Schlesser"
+     ]
+    },
+    {
+     "name": "Johnny Cecotto",
+     "entityId": "driver:cecotto",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Johnny Cecotto",
+      "Cecotto",
+      "J. Cecotto"
+     ]
+    },
+    {
+     "name": "Johnny Dumfries",
+     "entityId": "driver:dumfries",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Johnny Dumfries",
+      "Dumfries",
+      "J. Dumfries"
+     ]
+    },
+    {
+     "name": "Johnny Servoz-Gavin",
+     "entityId": "driver:gavin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Johnny Servoz-Gavin",
+      "Servoz-Gavin",
+      "J. Servoz-Gavin"
+     ]
+    },
+    {
+     "name": "Jonathan Palmer",
+     "entityId": "driver:palmer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Jonathan Palmer",
+      "Palmer",
+      "J. Palmer"
+     ]
+    },
+    {
+     "name": "Justin Wilson",
+     "entityId": "driver:wilson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Justin Wilson",
+      "Wilson",
+      "J. Wilson"
+     ]
+    },
+    {
+     "name": "Karl Kling",
+     "entityId": "driver:kling",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Karl Kling",
+      "Kling",
+      "K. Kling"
+     ]
+    },
+    {
+     "name": "Karl Wendlinger",
+     "entityId": "driver:wendlinger",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Karl Wendlinger",
+      "Wendlinger",
+      "K. Wendlinger"
+     ]
+    },
+    {
+     "name": "Kazuki Nakajima",
+     "entityId": "driver:nakajima",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Kazuki Nakajima",
+      "Nakajima",
+      "K. Nakajima"
+     ]
+    },
+    {
+     "name": "Lance Macklin",
+     "entityId": "driver:macklin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Lance Macklin",
+      "Macklin",
+      "L. Macklin"
+     ]
+    },
+    {
+     "name": "Lella Lombardi",
+     "entityId": "driver:lombardi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Lella Lombardi",
+      "Lombardi",
+      "L. Lombardi"
+     ]
+    },
+    {
+     "name": "Louis Rosier",
+     "entityId": "driver:rosier",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Louis Rosier",
+      "Rosier",
+      "L. Rosier"
+     ]
+    },
+    {
+     "name": "Luca Badoer",
+     "entityId": "driver:badoer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Luca Badoer",
+      "Badoer",
+      "L. Badoer"
+     ]
+    },
+    {
+     "name": "Luciano Burti",
+     "entityId": "driver:burti",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Luciano Burti",
+      "Burti",
+      "L. Burti"
+     ]
+    },
+    {
+     "name": "Manfred Winkelhock",
+     "entityId": "driver:manfred_winkelhock",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Manfred Winkelhock",
+      "Winkelhock",
+      "M. Winkelhock"
+     ]
+    },
+    {
+     "name": "Marc Gené",
+     "entityId": "driver:gene",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Marc Gené",
+      "Gené",
+      "M. Gené"
+     ]
+    },
+    {
+     "name": "Marc Surer",
+     "entityId": "driver:surer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Marc Surer",
+      "Surer",
+      "M. Surer"
+     ]
+    },
+    {
+     "name": "Marcus Ericsson",
+     "entityId": "driver:ericsson",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Marcus Ericsson",
+      "Ericsson",
+      "M. Ericsson"
+     ]
+    },
+    {
+     "name": "Martin Donnelly",
+     "entityId": "driver:donnelly",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Martin Donnelly",
+      "Donnelly",
+      "M. Donnelly"
+     ]
+    },
+    {
+     "name": "Masten Gregory",
+     "entityId": "driver:gregory",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Masten Gregory",
+      "Gregory",
+      "M. Gregory"
+     ]
+    },
+    {
+     "name": "Mauro Baldi",
+     "entityId": "driver:baldi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mauro Baldi",
+      "Baldi",
+      "M. Baldi"
+     ]
+    },
+    {
+     "name": "Maurício Gugelmin",
+     "entityId": "driver:gugelmin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Maurício Gugelmin",
+      "Gugelmin",
+      "M. Gugelmin"
+     ]
+    },
+    {
+     "name": "Mick Schumacher",
+     "entityId": "driver:mick_schumacher",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mick Schumacher",
+      "Schumacher",
+      "M. Schumacher"
+     ]
+    },
+    {
+     "name": "Mike Beuttler",
+     "entityId": "driver:beuttler",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mike Beuttler",
+      "Beuttler",
+      "M. Beuttler"
+     ]
+    },
+    {
+     "name": "Mike Parkes",
+     "entityId": "driver:parkes",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mike Parkes",
+      "Parkes",
+      "M. Parkes"
+     ]
+    },
+    {
+     "name": "Mike Spence",
+     "entityId": "driver:spence",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mike Spence",
+      "Spence",
+      "M. Spence"
+     ]
+    },
+    {
+     "name": "Narain Karthikeyan",
+     "entityId": "driver:karthikeyan",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Narain Karthikeyan",
+      "Karthikeyan",
+      "N. Karthikeyan"
+     ]
+    },
+    {
+     "name": "Nicholas Latifi",
+     "entityId": "driver:latifi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nicholas Latifi",
+      "Latifi",
+      "N. Latifi"
+     ]
+    },
+    {
+     "name": "Nikita Mazepin",
+     "entityId": "driver:mazepin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Nikita Mazepin",
+      "Mazepin",
+      "N. Mazepin"
+     ]
+    },
+    {
+     "name": "Olivier Beretta",
+     "entityId": "driver:beretta",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Olivier Beretta",
+      "Beretta",
+      "O. Beretta"
+     ]
+    },
+    {
+     "name": "Olivier Gendebien",
+     "entityId": "driver:gendebien",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Olivier Gendebien",
+      "Gendebien",
+      "O. Gendebien"
+     ]
+    },
+    {
+     "name": "Onofre Marimón",
+     "entityId": "driver:marimon",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Onofre Marimón",
+      "Marimón",
+      "O. Marimón"
+     ]
+    },
+    {
+     "name": "Patrick Friesacher",
+     "entityId": "driver:friesacher",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Patrick Friesacher",
+      "Friesacher",
+      "P. Friesacher"
+     ]
+    },
+    {
+     "name": "Paul Frère",
+     "entityId": "driver:frere",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Paul Frère",
+      "Frère",
+      "P. Frère"
+     ]
+    },
+    {
+     "name": "Pedro Diniz",
+     "entityId": "driver:diniz",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pedro Diniz",
+      "Diniz",
+      "P. Diniz"
+     ]
+    },
+    {
+     "name": "Pedro Lamy",
+     "entityId": "driver:lamy",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pedro Lamy",
+      "Lamy",
+      "P. Lamy"
+     ]
+    },
+    {
+     "name": "Peter Arundell",
+     "entityId": "driver:arundell",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Peter Arundell",
+      "Arundell",
+      "P. Arundell"
+     ]
+    },
+    {
+     "name": "Peter Whitehead",
+     "entityId": "driver:whitehead",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Peter Whitehead",
+      "Whitehead",
+      "P. Whitehead"
+     ]
+    },
+    {
+     "name": "Philippe Alliot",
+     "entityId": "driver:alliot",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Philippe Alliot",
+      "Alliot",
+      "P. Alliot"
+     ]
+    },
+    {
+     "name": "Philippe Streiff",
+     "entityId": "driver:streiff",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Philippe Streiff",
+      "Streiff",
+      "P. Streiff"
+     ]
+    },
+    {
+     "name": "Piercarlo Ghinzani",
+     "entityId": "driver:ghinzani",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Piercarlo Ghinzani",
+      "Ghinzani",
+      "P. Ghinzani"
+     ]
+    },
+    {
+     "name": "Pierluigi Martini",
+     "entityId": "driver:martini",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pierluigi Martini",
+      "Martini",
+      "P. Martini"
+     ]
+    },
+    {
+     "name": "Pierre Levegh",
+     "entityId": "driver:levegh",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pierre Levegh",
+      "Levegh",
+      "P. Levegh"
+     ]
+    },
+    {
+     "name": "Prince Bira",
+     "entityId": "driver:bira",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Prince Bira",
+      "Bira",
+      "P. Bira"
+     ]
+    },
+    {
+     "name": "Ralph Firman",
+     "entityId": "driver:firman",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ralph Firman",
+      "Firman",
+      "R. Firman"
+     ]
+    },
+    {
+     "name": "Reg Parnell",
+     "entityId": "driver:reg_parnell",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Reg Parnell",
+      "Parnell",
+      "R. Parnell"
+     ]
+    },
+    {
+     "name": "Reine Wisell",
+     "entityId": "driver:wisell",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Reine Wisell",
+      "Wisell",
+      "R. Wisell"
+     ]
+    },
+    {
+     "name": "Ricardo Rosset",
+     "entityId": "driver:rosset",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ricardo Rosset",
+      "Rosset",
+      "R. Rosset"
+     ]
+    },
+    {
+     "name": "Ricardo Zonta",
+     "entityId": "driver:zonta",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ricardo Zonta",
+      "Zonta",
+      "R. Zonta"
+     ]
+    },
+    {
+     "name": "Rikky von Opel",
+     "entityId": "driver:opel",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Rikky von Opel",
+      "von Opel",
+      "R. von Opel"
+     ]
+    },
+    {
+     "name": "Robert Manzon",
+     "entityId": "driver:manzon",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Robert Manzon",
+      "Manzon",
+      "R. Manzon"
+     ]
+    },
+    {
+     "name": "Roberto Guerrero",
+     "entityId": "driver:guerrero",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Roberto Guerrero",
+      "Guerrero",
+      "R. Guerrero"
+     ]
+    },
+    {
+     "name": "Rolf Stommelen",
+     "entityId": "driver:stommelen",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Rolf Stommelen",
+      "Stommelen",
+      "R. Stommelen"
+     ]
+    },
+    {
+     "name": "Ron Flockhart",
+     "entityId": "driver:flockhart",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ron Flockhart",
+      "Flockhart",
+      "R. Flockhart"
+     ]
+    },
+    {
+     "name": "Ronnie Bucknum",
+     "entityId": "driver:bucknum",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ronnie Bucknum",
+      "Bucknum",
+      "R. Bucknum"
+     ]
+    },
+    {
+     "name": "Rudi Fischer",
+     "entityId": "driver:fischer",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Rudi Fischer",
+      "Fischer",
+      "R. Fischer"
+     ]
+    },
+    {
+     "name": "Satoru Nakajima",
+     "entityId": "driver:satoru_nakajima",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Satoru Nakajima",
+      "Nakajima",
+      "S. Nakajima"
+     ]
+    },
+    {
+     "name": "Scott Speed",
+     "entityId": "driver:speed",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Scott Speed",
+      "Speed",
+      "S. Speed"
+     ]
+    },
+    {
+     "name": "Sergey Sirotkin",
+     "entityId": "driver:sirotkin",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Sergey Sirotkin",
+      "Sirotkin",
+      "S. Sirotkin"
+     ]
+    },
+    {
+     "name": "Shinji Nakano",
+     "entityId": "driver:nakano",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Shinji Nakano",
+      "Nakano",
+      "S. Nakano"
+     ]
+    },
+    {
+     "name": "Stefan Bellof",
+     "entityId": "driver:bellof",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Stefan Bellof",
+      "Bellof",
+      "S. Bellof"
+     ]
+    },
+    {
+     "name": "Stefano Modena",
+     "entityId": "driver:modena",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Stefano Modena",
+      "Modena",
+      "S. Modena"
+     ]
+    },
+    {
+     "name": "Stoffel Vandoorne",
+     "entityId": "driver:vandoorne",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Stoffel Vandoorne",
+      "Vandoorne",
+      "S. Vandoorne"
+     ]
+    },
+    {
+     "name": "Sébastien Bourdais",
+     "entityId": "driver:bourdais",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Sébastien Bourdais",
+      "Bourdais",
+      "S. Bourdais"
+     ]
+    },
+    {
+     "name": "Taki Inoue",
+     "entityId": "driver:inoue",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Taki Inoue",
+      "Inoue",
+      "T. Inoue"
+     ]
+    },
+    {
+     "name": "Tarso Marques",
+     "entityId": "driver:marques",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Tarso Marques",
+      "Marques",
+      "T. Marques"
+     ]
+    },
+    {
+     "name": "Tim Schenken",
+     "entityId": "driver:schenken",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Tim Schenken",
+      "Schenken",
+      "T. Schenken"
+     ]
+    },
+    {
+     "name": "Tony Maggs",
+     "entityId": "driver:maggs",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Tony Maggs",
+      "Maggs",
+      "T. Maggs"
+     ]
+    },
+    {
+     "name": "Toranosuke Takagi",
+     "entityId": "driver:takagi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Toranosuke Takagi",
+      "Takagi",
+      "T. Takagi"
+     ]
+    },
+    {
+     "name": "Troy Ruttman",
+     "entityId": "driver:ruttman",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Troy Ruttman",
+      "Ruttman",
+      "T. Ruttman"
+     ]
+    },
+    {
+     "name": "Ukyo Katayama",
+     "entityId": "driver:katayama",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Ukyo Katayama",
+      "Katayama",
+      "U. Katayama"
+     ]
+    },
+    {
+     "name": "Vic Elford",
+     "entityId": "driver:elford",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Vic Elford",
+      "Elford",
+      "V. Elford"
+     ]
+    },
+    {
+     "name": "Vitantonio Liuzzi",
+     "entityId": "driver:liuzzi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Vitantonio Liuzzi",
+      "Liuzzi",
+      "V. Liuzzi"
+     ]
+    },
+    {
+     "name": "Willy Mairesse",
+     "entityId": "driver:mairesse",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Willy Mairesse",
+      "Mairesse",
+      "W. Mairesse"
+     ]
+    },
+    {
+     "name": "Wilson Fittipaldi",
+     "entityId": "driver:wilson_fittipaldi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Wilson Fittipaldi",
+      "Fittipaldi",
+      "W. Fittipaldi"
+     ]
+    },
+    {
+     "name": "Yuki Tsunoda",
+     "entityId": "driver:tsunoda",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Yuki Tsunoda",
+      "Tsunoda",
+      "Y. Tsunoda"
+     ]
+    },
+    {
+     "name": "Zsolt Baumgartner",
+     "entityId": "driver:baumgartner",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Zsolt Baumgartner",
+      "Baumgartner",
+      "Z. Baumgartner"
+     ]
+    },
+    {
+     "name": "Éric Bernard",
+     "entityId": "driver:bernard",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Éric Bernard",
+      "Bernard",
+      "É. Bernard"
+     ]
+    },
+    {
+     "name": "Érik Comas",
+     "entityId": "driver:comas",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Érik Comas",
+      "Comas",
+      "É. Comas"
+     ]
+    },
+    {
+     "name": "Aguri Suzuki",
+     "entityId": "driver:suzuki",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Aguri Suzuki",
+      "Suzuki",
+      "A. Suzuki"
+     ]
+    },
+    {
+     "name": "Alessandro Nannini",
+     "entityId": "driver:nannini",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alessandro Nannini",
+      "Nannini",
+      "A. Nannini"
+     ]
+    },
+    {
+     "name": "Alexander Albon",
+     "entityId": "driver:albon",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alexander Albon",
+      "Albon",
+      "A. Albon"
+     ]
+    },
+    {
+     "name": "Alexander Wurz",
+     "entityId": "driver:wurz",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alexander Wurz",
+      "Wurz",
+      "A. Wurz"
+     ]
+    },
+    {
+     "name": "Alfonso de Portago",
+     "entityId": "driver:portago",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Alfonso de Portago",
+      "de Portago",
+      "A. de Portago"
+     ]
+    },
+    {
+     "name": "Andrea de Cesaris",
+     "entityId": "driver:cesaris",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Andrea de Cesaris",
+      "de Cesaris",
+      "A. de Cesaris"
+     ]
+    },
+    {
+     "name": "Carlos Pace",
+     "entityId": "driver:pace",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Carlos Pace",
+      "Pace",
+      "C. Pace"
+     ]
+    },
+    {
+     "name": "Carlos Reutemann",
+     "entityId": "driver:reutemann",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Carlos Reutemann",
+      "Reutemann",
+      "C. Reutemann"
+     ]
+    },
+    {
+     "name": "Chris Amon",
+     "entityId": "driver:amon",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Chris Amon",
+      "Amon",
+      "C. Amon"
+     ]
+    },
+    {
+     "name": "Clay Regazzoni",
+     "entityId": "driver:regazzoni",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Clay Regazzoni",
+      "Regazzoni",
+      "C. Regazzoni"
+     ]
+    },
+    {
+     "name": "Dan Gurney",
+     "entityId": "driver:gurney",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Dan Gurney",
+      "Gurney",
+      "D. Gurney"
+     ]
+    },
+    {
+     "name": "Daniil Kvyat",
+     "entityId": "driver:kvyat",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Daniil Kvyat",
+      "Kvyat",
+      "D. Kvyat"
+     ]
+    },
+    {
+     "name": "Derek Warwick",
+     "entityId": "driver:warwick",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Derek Warwick",
+      "Warwick",
+      "D. Warwick"
+     ]
+    },
+    {
+     "name": "Didier Pironi",
+     "entityId": "driver:pironi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Didier Pironi",
+      "Pironi",
+      "D. Pironi"
+     ]
+    },
+    {
+     "name": "Eddie Cheever",
+     "entityId": "driver:cheever",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Eddie Cheever",
+      "Cheever",
+      "E. Cheever"
+     ]
+    },
+    {
+     "name": "Elio de Angelis",
+     "entityId": "driver:angelis",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Elio de Angelis",
+      "de Angelis",
+      "E. de Angelis"
+     ]
+    },
+    {
+     "name": "Eugenio Castellotti",
+     "entityId": "driver:castellotti",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Eugenio Castellotti",
+      "Castellotti",
+      "E. Castellotti"
+     ]
+    },
+    {
+     "name": "François Cevert",
+     "entityId": "driver:cevert",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "François Cevert",
+      "Cevert",
+      "F. Cevert"
+     ]
+    },
+    {
+     "name": "Giancarlo Baghetti",
+     "entityId": "driver:baghetti",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Giancarlo Baghetti",
+      "Baghetti",
+      "G. Baghetti"
+     ]
+    },
+    {
+     "name": "Gianni Morbidelli",
+     "entityId": "driver:morbidelli",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Gianni Morbidelli",
+      "Morbidelli",
+      "G. Morbidelli"
+     ]
+    },
+    {
+     "name": "Gunnar Nilsson",
+     "entityId": "driver:nilsson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Gunnar Nilsson",
+      "Nilsson",
+      "G. Nilsson"
+     ]
+    },
+    {
+     "name": "Hans Herrmann",
+     "entityId": "driver:herrmann",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Hans Herrmann",
+      "Herrmann",
+      "H. Herrmann"
+     ]
+    },
+    {
+     "name": "Hans-Joachim Stuck",
+     "entityId": "driver:stuck",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Hans-Joachim Stuck",
+      "Stuck",
+      "H. Stuck"
+     ]
+    },
+    {
+     "name": "Heikki Kovalainen",
+     "entityId": "driver:kovalainen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Heikki Kovalainen",
+      "Kovalainen",
+      "H. Kovalainen"
+     ]
+    },
+    {
+     "name": "Heinz-Harald Frentzen",
+     "entityId": "driver:frentzen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Heinz-Harald Frentzen",
+      "Frentzen",
+      "H. Frentzen"
+     ]
+    },
+    {
+     "name": "Henri Pescarolo",
+     "entityId": "driver:pescarolo",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Henri Pescarolo",
+      "Pescarolo",
+      "H. Pescarolo"
+     ]
+    },
+    {
+     "name": "Innes Ireland",
+     "entityId": "driver:ireland",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Innes Ireland",
+      "Ireland",
+      "I. Ireland"
+     ]
+    },
+    {
+     "name": "Ivan Capelli",
+     "entityId": "driver:capelli",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Ivan Capelli",
+      "Capelli",
+      "I. Capelli"
+     ]
+    },
+    {
+     "name": "Jackie Oliver",
+     "entityId": "driver:oliver",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jackie Oliver",
+      "Oliver",
+      "J. Oliver"
+     ]
+    },
+    {
+     "name": "Jacky Ickx",
+     "entityId": "driver:ickx",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jacky Ickx",
+      "Ickx",
+      "J. Ickx"
+     ]
+    },
+    {
+     "name": "Jacques Laffite",
+     "entityId": "driver:laffite",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jacques Laffite",
+      "Laffite",
+      "J. Laffite"
+     ]
+    },
+    {
+     "name": "Jarno Trulli",
+     "entityId": "driver:trulli",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jarno Trulli",
+      "Trulli",
+      "J. Trulli"
+     ]
+    },
+    {
+     "name": "Jean Alesi",
+     "entityId": "driver:alesi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean Alesi",
+      "Alesi",
+      "J. Alesi"
+     ]
+    },
+    {
+     "name": "Jean Behra",
+     "entityId": "driver:behra",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean Behra",
+      "Behra",
+      "J. Behra"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Beltoise",
+     "entityId": "driver:beltoise",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean-Pierre Beltoise",
+      "Beltoise",
+      "J. Beltoise"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jabouille",
+     "entityId": "driver:jabouille",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean-Pierre Jabouille",
+      "Jabouille",
+      "J. Jabouille"
+     ]
+    },
+    {
+     "name": "Jean-Pierre Jarier",
+     "entityId": "driver:jarier",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jean-Pierre Jarier",
+      "Jarier",
+      "J. Jarier"
+     ]
+    },
+    {
+     "name": "Jo Bonnier",
+     "entityId": "driver:bonnier",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jo Bonnier",
+      "Bonnier",
+      "J. Bonnier"
+     ]
+    },
+    {
+     "name": "Jo Siffert",
+     "entityId": "driver:siffert",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jo Siffert",
+      "Siffert",
+      "J. Siffert"
+     ]
+    },
+    {
+     "name": "Jochen Mass",
+     "entityId": "driver:mass",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jochen Mass",
+      "Mass",
+      "J. Mass"
+     ]
+    },
+    {
+     "name": "John Watson",
+     "entityId": "driver:watson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "John Watson",
+      "Watson",
+      "J. Watson"
+     ]
+    },
+    {
+     "name": "Johnny Herbert",
+     "entityId": "driver:herbert",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Johnny Herbert",
+      "Herbert",
+      "J. Herbert"
+     ]
+    },
+    {
+     "name": "Jos Verstappen",
+     "entityId": "driver:verstappen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jos Verstappen",
+      "Verstappen",
+      "J. Verstappen"
+     ]
+    },
+    {
+     "name": "José Froilán González",
+     "entityId": "driver:gonzalez",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "José Froilán González",
+      "González",
+      "J. González"
+     ]
+    },
+    {
+     "name": "Jyrki Järvilehto",
+     "entityId": "driver:lehto",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jyrki Järvilehto",
+      "Järvilehto",
+      "J. Järvilehto"
+     ]
+    },
+    {
+     "name": "Kevin Magnussen",
+     "entityId": "driver:kevin_magnussen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Kevin Magnussen",
+      "Magnussen",
+      "K. Magnussen"
+     ]
+    },
+    {
+     "name": "Lorenzo Bandini",
+     "entityId": "driver:bandini",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Lorenzo Bandini",
+      "Bandini",
+      "L. Bandini"
+     ]
+    },
+    {
+     "name": "Louis Chiron",
+     "entityId": "driver:chiron",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Louis Chiron",
+      "Chiron",
+      "L. Chiron"
+     ]
+    },
+    {
+     "name": "Lucien Bianchi",
+     "entityId": "driver:bianchi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Lucien Bianchi",
+      "Bianchi",
+      "L. Bianchi"
+     ]
+    },
+    {
+     "name": "Ludovico Scarfiotti",
+     "entityId": "driver:scarfiotti",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Ludovico Scarfiotti",
+      "Scarfiotti",
+      "L. Scarfiotti"
+     ]
+    },
+    {
+     "name": "Luigi Fagioli",
+     "entityId": "driver:fagioli",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Luigi Fagioli",
+      "Fagioli",
+      "L. Fagioli"
+     ]
+    },
+    {
+     "name": "Luigi Musso",
+     "entityId": "driver:musso",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Luigi Musso",
+      "Musso",
+      "L. Musso"
+     ]
+    },
+    {
+     "name": "Luigi Villoresi",
+     "entityId": "driver:villoresi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Luigi Villoresi",
+      "Villoresi",
+      "L. Villoresi"
+     ]
+    },
+    {
+     "name": "Mark Blundell",
+     "entityId": "driver:blundell",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mark Blundell",
+      "Blundell",
+      "M. Blundell"
+     ]
+    },
+    {
+     "name": "Mark Donohue",
+     "entityId": "driver:donohue",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mark Donohue",
+      "Donohue",
+      "M. Donohue"
+     ]
+    },
+    {
+     "name": "Martin Brundle",
+     "entityId": "driver:brundle",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Martin Brundle",
+      "Brundle",
+      "M. Brundle"
+     ]
+    },
+    {
+     "name": "Maurice Trintignant",
+     "entityId": "driver:trintignant",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Maurice Trintignant",
+      "Trintignant",
+      "M. Trintignant"
+     ]
+    },
+    {
+     "name": "Michael Andretti",
+     "entityId": "driver:andretti",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Michael Andretti",
+      "Andretti",
+      "M. Andretti"
+     ]
+    },
+    {
+     "name": "Michele Alboreto",
+     "entityId": "driver:alboreto",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Michele Alboreto",
+      "Alboreto",
+      "M. Alboreto"
+     ]
+    },
+    {
+     "name": "Mika Salo",
+     "entityId": "driver:salo",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mika Salo",
+      "Salo",
+      "M. Salo"
+     ]
+    },
+    {
+     "name": "Mike Hailwood",
+     "entityId": "driver:hailwood",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Mike Hailwood",
+      "Hailwood",
+      "M. Hailwood"
+     ]
+    },
+    {
+     "name": "Nelson Piquet Jr.",
+     "entityId": "driver:piquet_jr",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nelson Piquet Jr.",
+      "Piquet Jr.",
+      "N. Piquet Jr."
+     ]
+    },
+    {
+     "name": "Nick Heidfeld",
+     "entityId": "driver:heidfeld",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nick Heidfeld",
+      "Heidfeld",
+      "N. Heidfeld"
+     ]
+    },
+    {
+     "name": "Nico Hülkenberg",
+     "entityId": "driver:hulkenberg",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nico Hülkenberg",
+      "Hülkenberg",
+      "N. Hülkenberg"
+     ]
+    },
+    {
+     "name": "Nicola Larini",
+     "entityId": "driver:larini",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nicola Larini",
+      "Larini",
+      "N. Larini"
+     ]
+    },
+    {
+     "name": "Nino Farina",
+     "entityId": "driver:farina",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Nino Farina",
+      "Farina",
+      "N. Farina"
+     ]
+    },
+    {
+     "name": "Olivier Panis",
+     "entityId": "driver:panis",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Olivier Panis",
+      "Panis",
+      "O. Panis"
+     ]
+    },
+    {
+     "name": "Patrick Depailler",
+     "entityId": "driver:depailler",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Patrick Depailler",
+      "Depailler",
+      "P. Depailler"
+     ]
+    },
+    {
+     "name": "Patrick Tambay",
+     "entityId": "driver:tambay",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Patrick Tambay",
+      "Tambay",
+      "P. Tambay"
+     ]
+    },
+    {
+     "name": "Pedro Rodríguez",
+     "entityId": "driver:rodriguez",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Pedro Rodríguez",
+      "Rodríguez",
+      "P. Rodríguez"
+     ]
+    },
+    {
+     "name": "Pedro de la Rosa",
+     "entityId": "driver:rosa",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Pedro de la Rosa",
+      "de la Rosa",
+      "P. de la Rosa"
+     ]
+    },
+    {
+     "name": "Peter Collins",
+     "entityId": "driver:collins",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Peter Collins",
+      "Collins",
+      "P. Collins"
+     ]
+    },
+    {
+     "name": "Peter Gethin",
+     "entityId": "driver:gethin",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Peter Gethin",
+      "Gethin",
+      "P. Gethin"
+     ]
+    },
+    {
+     "name": "Phil Hill",
+     "entityId": "driver:phil_hill",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Phil Hill",
+      "Hill",
+      "P. Hill"
+     ]
+    },
+    {
+     "name": "Piero Taruffi",
+     "entityId": "driver:taruffi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Piero Taruffi",
+      "Taruffi",
+      "P. Taruffi"
+     ]
+    },
+    {
+     "name": "Piers Courage",
+     "entityId": "driver:courage",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Piers Courage",
+      "Courage",
+      "P. Courage"
+     ]
+    },
+    {
+     "name": "René Arnoux",
+     "entityId": "driver:arnoux",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "René Arnoux",
+      "Arnoux",
+      "R. Arnoux"
+     ]
+    },
+    {
+     "name": "Riccardo Patrese",
+     "entityId": "driver:patrese",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Riccardo Patrese",
+      "Patrese",
+      "R. Patrese"
+     ]
+    },
+    {
+     "name": "Richard Attwood",
+     "entityId": "driver:attwood",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Richard Attwood",
+      "Attwood",
+      "R. Attwood"
+     ]
+    },
+    {
+     "name": "Richie Ginther",
+     "entityId": "driver:ginther",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Richie Ginther",
+      "Ginther",
+      "R. Ginther"
+     ]
+    },
+    {
+     "name": "Roberto Moreno",
+     "entityId": "driver:moreno",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Roberto Moreno",
+      "Moreno",
+      "R. Moreno"
+     ]
+    },
+    {
+     "name": "Ronnie Peterson",
+     "entityId": "driver:peterson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Ronnie Peterson",
+      "Peterson",
+      "R. Peterson"
+     ]
+    },
+    {
+     "name": "Roy Salvadori",
+     "entityId": "driver:salvadori",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Roy Salvadori",
+      "Salvadori",
+      "R. Salvadori"
+     ]
+    },
+    {
+     "name": "Stefan Johansson",
+     "entityId": "driver:johansson",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Stefan Johansson",
+      "Johansson",
+      "S. Johansson"
+     ]
+    },
+    {
+     "name": "Stuart Lewis-Evans",
+     "entityId": "driver:lewis-evans",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Stuart Lewis-Evans",
+      "Lewis-Evans",
+      "S. Lewis-Evans"
+     ]
+    },
+    {
+     "name": "Takuma Sato",
+     "entityId": "driver:sato",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Takuma Sato",
+      "Sato",
+      "T. Sato"
+     ]
+    },
+    {
+     "name": "Teo Fabi",
+     "entityId": "driver:fabi",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Teo Fabi",
+      "Fabi",
+      "T. Fabi"
+     ]
+    },
+    {
+     "name": "Thierry Boutsen",
+     "entityId": "driver:boutsen",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Thierry Boutsen",
+      "Boutsen",
+      "T. Boutsen"
+     ]
+    },
+    {
+     "name": "Tiago Monteiro",
+     "entityId": "driver:monteiro",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Tiago Monteiro",
+      "Monteiro",
+      "T. Monteiro"
+     ]
+    },
+    {
+     "name": "Timo Glock",
+     "entityId": "driver:glock",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Timo Glock",
+      "Glock",
+      "T. Glock"
+     ]
+    },
+    {
+     "name": "Tom Pryce",
+     "entityId": "driver:pryce",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Tom Pryce",
+      "Pryce",
+      "T. Pryce"
+     ]
+    },
+    {
+     "name": "Vittorio Brambilla",
+     "entityId": "driver:brambilla",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Vittorio Brambilla",
+      "Brambilla",
+      "V. Brambilla"
+     ]
+    },
+    {
+     "name": "Wolfgang von Trips",
+     "entityId": "driver:trips",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Wolfgang von Trips",
+      "von Trips",
+      "W. von Trips"
+     ]
+    },
+    {
+     "name": "Alain Prost",
+     "entityId": "driver:prost",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Alain Prost",
+      "Prost",
+      "A. Prost"
+     ]
+    },
+    {
+     "name": "Alan Jones",
+     "entityId": "driver:jones",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Alan Jones",
+      "Jones",
+      "A. Jones"
+     ]
+    },
+    {
+     "name": "Alberto Ascari",
+     "entityId": "driver:ascari",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Alberto Ascari",
+      "Ascari",
+      "A. Ascari"
+     ]
+    },
+    {
+     "name": "Ayrton Senna",
+     "entityId": "driver:senna",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Ayrton Senna",
+      "Senna",
+      "A. Senna"
+     ]
+    },
+    {
+     "name": "Bruce McLaren",
+     "entityId": "driver:mclaren",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Bruce McLaren",
+      "McLaren",
+      "B. McLaren"
+     ]
+    },
+    {
+     "name": "Carlos Sainz",
+     "entityId": "driver:sainz",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Carlos Sainz",
+      "Sainz",
+      "C. Sainz"
+     ]
+    },
+    {
+     "name": "Charles Leclerc",
+     "entityId": "driver:leclerc",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Charles Leclerc",
+      "Leclerc",
+      "C. Leclerc"
+     ]
+    },
+    {
+     "name": "Damon Hill",
+     "entityId": "driver:damon_hill",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Damon Hill",
+      "Hill",
+      "D. Hill"
+     ]
+    },
+    {
+     "name": "Daniel Ricciardo",
+     "entityId": "driver:ricciardo",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Daniel Ricciardo",
+      "Ricciardo",
+      "D. Ricciardo"
+     ]
+    },
+    {
+     "name": "David Coulthard",
+     "entityId": "driver:coulthard",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "David Coulthard",
+      "Coulthard",
+      "D. Coulthard"
+     ]
+    },
+    {
+     "name": "Denny Hulme",
+     "entityId": "driver:hulme",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Denny Hulme",
+      "Hulme",
+      "D. Hulme"
+     ]
+    },
+    {
+     "name": "Eddie Irvine",
+     "entityId": "driver:irvine",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Eddie Irvine",
+      "Irvine",
+      "E. Irvine"
+     ]
+    },
+    {
+     "name": "Emerson Fittipaldi",
+     "entityId": "driver:emerson_fittipaldi",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Emerson Fittipaldi",
+      "Fittipaldi",
+      "E. Fittipaldi"
+     ]
+    },
+    {
+     "name": "Esteban Ocon",
+     "entityId": "driver:ocon",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Esteban Ocon",
+      "Ocon",
+      "E. Ocon"
+     ]
+    },
+    {
+     "name": "Felipe Massa",
+     "entityId": "driver:massa",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Felipe Massa",
+      "Massa",
+      "F. Massa"
+     ]
+    },
+    {
+     "name": "Fernando Alonso",
+     "entityId": "driver:alonso",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Fernando Alonso",
+      "Alonso",
+      "F. Alonso"
+     ]
+    },
+    {
+     "name": "George Russell",
+     "entityId": "driver:russell",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "George Russell",
+      "Russell",
+      "G. Russell"
+     ]
+    },
+    {
+     "name": "Gerhard Berger",
+     "entityId": "driver:berger",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Gerhard Berger",
+      "Berger",
+      "G. Berger"
+     ]
+    },
+    {
+     "name": "Giancarlo Fisichella",
+     "entityId": "driver:fisichella",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Giancarlo Fisichella",
+      "Fisichella",
+      "G. Fisichella"
+     ]
+    },
+    {
+     "name": "Gilles Villeneuve",
+     "entityId": "driver:gilles_villeneuve",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Gilles Villeneuve",
+      "Villeneuve",
+      "G. Villeneuve"
+     ]
+    },
+    {
+     "name": "Graham Hill",
+     "entityId": "driver:hill",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Graham Hill",
+      "Hill",
+      "G. Hill"
+     ]
+    },
+    {
+     "name": "Jack Brabham",
+     "entityId": "driver:jack_brabham",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jack Brabham",
+      "Brabham",
+      "J. Brabham"
+     ]
+    },
+    {
+     "name": "Jackie Stewart",
+     "entityId": "driver:stewart",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jackie Stewart",
+      "Stewart",
+      "J. Stewart"
+     ]
+    },
+    {
+     "name": "Jacques Villeneuve",
+     "entityId": "driver:villeneuve",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jacques Villeneuve",
+      "Villeneuve",
+      "J. Villeneuve"
+     ]
+    },
+    {
+     "name": "James Hunt",
+     "entityId": "driver:hunt",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "James Hunt",
+      "Hunt",
+      "J. Hunt"
+     ]
+    },
+    {
+     "name": "Jenson Button",
+     "entityId": "driver:button",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jenson Button",
+      "Button",
+      "J. Button"
+     ]
+    },
+    {
+     "name": "Jim Clark",
+     "entityId": "driver:clark",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jim Clark",
+      "Clark",
+      "J. Clark"
+     ]
+    },
+    {
+     "name": "Jochen Rindt",
+     "entityId": "driver:rindt",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jochen Rindt",
+      "Rindt",
+      "J. Rindt"
+     ]
+    },
+    {
+     "name": "Jody Scheckter",
+     "entityId": "driver:scheckter",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jody Scheckter",
+      "Scheckter",
+      "J. Scheckter"
+     ]
+    },
+    {
+     "name": "John Surtees",
+     "entityId": "driver:surtees",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "John Surtees",
+      "Surtees",
+      "J. Surtees"
+     ]
+    },
+    {
+     "name": "Juan Fangio",
+     "entityId": "driver:fangio",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Juan Fangio",
+      "Fangio",
+      "J. Fangio"
+     ]
+    },
+    {
+     "name": "Juan Pablo Montoya",
+     "entityId": "driver:montoya",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Juan Pablo Montoya",
+      "Pablo Montoya",
+      "J. Pablo Montoya"
+     ]
+    },
+    {
+     "name": "Keke Rosberg",
+     "entityId": "driver:keke_rosberg",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Keke Rosberg",
+      "Rosberg",
+      "K. Rosberg"
+     ]
+    },
+    {
+     "name": "Kimi Räikkönen",
+     "entityId": "driver:raikkonen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Kimi Räikkönen",
+      "Räikkönen",
+      "K. Räikkönen"
+     ]
+    },
+    {
+     "name": "Lance Stroll",
+     "entityId": "driver:stroll",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lance Stroll",
+      "Stroll",
+      "L. Stroll"
+     ]
+    },
+    {
+     "name": "Lando Norris",
+     "entityId": "driver:norris",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lando Norris",
+      "Norris",
+      "L. Norris"
+     ]
+    },
+    {
+     "name": "Lewis Hamilton",
+     "entityId": "driver:hamilton",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Lewis Hamilton",
+      "Hamilton",
+      "L. Hamilton"
+     ]
+    },
+    {
+     "name": "Mario Andretti",
+     "entityId": "driver:mario_andretti",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Mario Andretti",
+      "Andretti",
+      "M. Andretti"
+     ]
+    },
+    {
+     "name": "Mark Webber",
+     "entityId": "driver:webber",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Mark Webber",
+      "Webber",
+      "M. Webber"
+     ]
+    },
+    {
+     "name": "Max Verstappen",
+     "entityId": "driver:max_verstappen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Max Verstappen",
+      "Verstappen",
+      "M. Verstappen"
+     ]
+    },
+    {
+     "name": "Michael Schumacher",
+     "entityId": "driver:michael_schumacher",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Michael Schumacher",
+      "Schumacher",
+      "M. Schumacher"
+     ]
+    },
+    {
+     "name": "Mika Häkkinen",
+     "entityId": "driver:hakkinen",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Mika Häkkinen",
+      "Häkkinen",
+      "M. Häkkinen"
+     ]
+    },
+    {
+     "name": "Mike Hawthorn",
+     "entityId": "driver:hawthorn",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Mike Hawthorn",
+      "Hawthorn",
+      "M. Hawthorn"
+     ]
+    },
+    {
+     "name": "Nelson Piquet",
+     "entityId": "driver:piquet",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nelson Piquet",
+      "Piquet",
+      "N. Piquet"
+     ]
+    },
+    {
+     "name": "Nico Rosberg",
+     "entityId": "driver:rosberg",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nico Rosberg",
+      "Rosberg",
+      "N. Rosberg"
+     ]
+    },
+    {
+     "name": "Nigel Mansell",
+     "entityId": "driver:mansell",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Nigel Mansell",
+      "Mansell",
+      "N. Mansell"
+     ]
+    },
+    {
+     "name": "Niki Lauda",
+     "entityId": "driver:lauda",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Niki Lauda",
+      "Lauda",
+      "N. Lauda"
+     ]
+    },
+    {
+     "name": "Pierre Gasly",
+     "entityId": "driver:gasly",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Pierre Gasly",
+      "Gasly",
+      "P. Gasly"
+     ]
+    },
+    {
+     "name": "Ralf Schumacher",
+     "entityId": "driver:ralf_schumacher",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Ralf Schumacher",
+      "Schumacher",
+      "R. Schumacher"
+     ]
+    },
+    {
+     "name": "Robert Kubica",
+     "entityId": "driver:kubica",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Robert Kubica",
+      "Kubica",
+      "R. Kubica"
+     ]
+    },
+    {
+     "name": "Romain Grosjean",
+     "entityId": "driver:grosjean",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Romain Grosjean",
+      "Grosjean",
+      "R. Grosjean"
+     ]
+    },
+    {
+     "name": "Rubens Barrichello",
+     "entityId": "driver:barrichello",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Rubens Barrichello",
+      "Barrichello",
+      "R. Barrichello"
+     ]
+    },
+    {
+     "name": "Sebastian Vettel",
+     "entityId": "driver:vettel",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Sebastian Vettel",
+      "Vettel",
+      "S. Vettel"
+     ]
+    },
+    {
+     "name": "Sergio Pérez",
+     "entityId": "driver:perez",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Sergio Pérez",
+      "Pérez",
+      "S. Pérez"
+     ]
+    },
+    {
+     "name": "Stirling Moss",
+     "entityId": "driver:moss",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Stirling Moss",
+      "Moss",
+      "S. Moss"
+     ]
+    },
+    {
+     "name": "Valtteri Bottas",
+     "entityId": "driver:bottas",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Valtteri Bottas",
+      "Bottas",
+      "V. Bottas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podium_for:cooper",
+   "family": "podium_for_constructor",
+   "text": "Name a driver who finished on the podium for Cooper",
+   "answerType": "driver",
+   "answerCount": 15,
+   "tierCounts": {
+    "5": 3,
+    "4": 2,
+    "3": 5,
+    "2": 4,
+    "1": 1
+   },
+   "flags": [
+    "THIN"
+   ],
+   "answers": [
+    {
+     "name": "Brian Redman",
+     "entityId": "driver:redman",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Brian Redman",
+      "Redman",
+      "B. Redman"
+     ]
+    },
+    {
+     "name": "John Love",
+     "entityId": "driver:love",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "John Love",
+      "Love",
+      "J. Love"
+     ]
+    },
+    {
+     "name": "Tony Maggs",
+     "entityId": "driver:maggs",
+     "tier": 5,
+     "points": 100,
+     "aliases": [
+      "Tony Maggs",
+      "Maggs",
+      "T. Maggs"
+     ]
+    },
+    {
+     "name": "Masten Gregory",
+     "entityId": "driver:gregory",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Masten Gregory",
+      "Gregory",
+      "M. Gregory"
+     ]
+    },
+    {
+     "name": "Olivier Gendebien",
+     "entityId": "driver:gendebien",
+     "tier": 4,
+     "points": 85,
+     "aliases": [
+      "Olivier Gendebien",
+      "Gendebien",
+      "O. Gendebien"
+     ]
+    },
+    {
+     "name": "Lucien Bianchi",
+     "entityId": "driver:bianchi",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Lucien Bianchi",
+      "Bianchi",
+      "L. Bianchi"
+     ]
+    },
+    {
+     "name": "Maurice Trintignant",
+     "entityId": "driver:trintignant",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Maurice Trintignant",
+      "Trintignant",
+      "M. Trintignant"
+     ]
+    },
+    {
+     "name": "Mike Hawthorn",
+     "entityId": "driver:hawthorn",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Mike Hawthorn",
+      "Hawthorn",
+      "M. Hawthorn"
+     ]
+    },
+    {
+     "name": "Pedro Rodríguez",
+     "entityId": "driver:rodriguez",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Pedro Rodríguez",
+      "Rodríguez",
+      "P. Rodríguez"
+     ]
+    },
+    {
+     "name": "Roy Salvadori",
+     "entityId": "driver:salvadori",
+     "tier": 3,
+     "points": 60,
+     "aliases": [
+      "Roy Salvadori",
+      "Salvadori",
+      "R. Salvadori"
+     ]
+    },
+    {
+     "name": "Bruce McLaren",
+     "entityId": "driver:mclaren",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Bruce McLaren",
+      "McLaren",
+      "B. McLaren"
+     ]
+    },
+    {
+     "name": "Jochen Rindt",
+     "entityId": "driver:rindt",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Jochen Rindt",
+      "Rindt",
+      "J. Rindt"
+     ]
+    },
+    {
+     "name": "John Surtees",
+     "entityId": "driver:surtees",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "John Surtees",
+      "Surtees",
+      "J. Surtees"
+     ]
+    },
+    {
+     "name": "Stirling Moss",
+     "entityId": "driver:moss",
+     "tier": 2,
+     "points": 30,
+     "aliases": [
+      "Stirling Moss",
+      "Moss",
+      "S. Moss"
+     ]
+    },
+    {
+     "name": "Jack Brabham",
+     "entityId": "driver:jack_brabham",
+     "tier": 1,
+     "points": 10,
+     "aliases": [
+      "Jack Brabham",
+      "Brabham",
+      "J. Brabham"
+     ]
+    }
+   ]
+  }
+ ],
+ "flaggedPrompts": 1
+}

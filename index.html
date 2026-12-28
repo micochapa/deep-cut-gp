@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Deep Cut GP — the daily Grand Prix deep-cut game</title>
+<meta name="description" content="Deep Cut GP: a daily game for Grand Prix racing fans. Seven prompts, 25 seconds each — the rarer your correct answer, the more it scores.">
+<!--
+  TODO Phase 3 — Alldle (alldle.net) integration, added at submission time:
+  1) Paste the Alldle domain-verification meta tag here (issued at alldle.net/creator
+     when the game is submitted) and press "Verify now" in the Alldle dashboard.
+  2) Load the Alldle SDK snippet here for per-puzzle win-rate / guess stats.
+  NOTE: use alldle.net ONLY — alldle.games is a different, paid site.
+-->
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏁</text></svg>">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="logo" aria-hidden="true">🏁</div>
+    <h1>Deep Cut <span class="gp">GP</span></h1>
+    <p class="tagline">The daily deep-cut game for Grand Prix racing fans.<br>
+    Seven prompts. 25 seconds each. <strong>Rarer answers score more.</strong></p>
+  </header>
+
+  <!-- ============ HOME ============ -->
+  <section id="screen-home" class="screen">
+    <div class="card">
+      <div class="puzzle-line">
+        <span id="home-puzzle">Puzzle #–</span>
+        <span id="home-streak" class="streak" title="Day streak"></span>
+      </div>
+      <p id="home-status" class="status">Loading today's set…</p>
+      <button id="btn-play" class="btn btn-primary" disabled>Play today's set</button>
+      <button id="btn-results" class="btn btn-ghost hidden">See today's result</button>
+      <button id="btn-practice" class="btn btn-ghost hidden">Practice today's set</button>
+      <p id="home-best" class="best"></p>
+    </div>
+
+    <div class="card howto">
+      <h2>How it works</h2>
+      <ul>
+        <li>Each prompt has many correct answers — name <em>any</em> one.</li>
+        <li>Obvious answers score 10. Deep cuts score up to <strong>100</strong>.</li>
+        <li>Surnames are fine ("Baghetti"). First names help when a surname is shared.</li>
+        <li>One official run per day. Practice runs don't count.</li>
+      </ul>
+      <div class="tier-legend">
+        <span class="chip t5">100 · Deep Cut</span>
+        <span class="chip t4">85 · Rare</span>
+        <span class="chip t3">60 · Uncommon</span>
+        <span class="chip t2">30 · Known</span>
+        <span class="chip t1">10 · Obvious</span>
+      </div>
+    </div>
+
+    <div id="yesterday-card" class="card hidden">
+      <h2>Yesterday's deepest cuts</h2>
+      <p class="muted">The 100-point answers from yesterday's set:</p>
+      <div id="yesterday-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ GAME ============ -->
+  <section id="screen-game" class="screen hidden">
+    <div class="game-top">
+      <span id="game-progress">Prompt 1 of 7</span>
+      <span id="game-mode" class="mode-badge hidden">PRACTICE</span>
+      <span id="game-score">Score 0</span>
+    </div>
+    <div class="timerbar"><div id="timer-fill"></div></div>
+    <div id="timer-num" class="timer-num">25</div>
+
+    <div class="card prompt-card">
+      <p id="prompt-text" class="prompt-text"></p>
+      <p id="prompt-meta" class="muted"></p>
+      <form id="answer-form" autocomplete="off">
+        <input id="answer-input" type="text" inputmode="text" autocapitalize="words"
+               autocorrect="off" spellcheck="false" placeholder="Type a name…" aria-label="Your answer">
+        <button type="submit" class="btn btn-primary">Answer</button>
+      </form>
+      <button id="btn-skip" class="btn-link">Skip this prompt</button>
+      <div id="feedback" class="feedback hidden" role="status"></div>
+    </div>
+  </section>
+
+  <!-- ============ SUMMARY ============ -->
+  <section id="screen-summary" class="screen hidden">
+    <div class="card">
+      <h2 id="summary-title">Your result</h2>
+      <div id="summary-score" class="big-score"></div>
+      <p id="summary-streak" class="status"></p>
+      <div id="summary-rows"></div>
+      <label class="share-label" for="share-text">Share your result (no spoilers):</label>
+      <textarea id="share-text" readonly rows="5"></textarea>
+      <button id="btn-share" class="btn btn-primary">Copy result</button>
+      <p id="share-note" class="muted"></p>
+      <div class="row-btns">
+        <button id="btn-again" class="btn btn-ghost">Practice this set</button>
+        <button id="btn-home" class="btn btn-ghost">Home</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="devfoot">
+    <span>Deep Cut GP — gate prototype</span>
+    <label>Test a day:
+      <select id="dev-day-picker" aria-label="Practice a specific day"></select>
+    </label>
+  </footer>
+
+</div>
+<script src="game.js"></script>
+</body>
+</html>
